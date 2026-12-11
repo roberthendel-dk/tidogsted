@@ -1215,6 +1215,8 @@ $('csv').onclick=()=>{const c=v=>'"'+String(v??'').replace(/"/g,'""')+'"';gemFil
 $('json').onclick=()=>gemFil(`tid-og-sted_${komId}_${avis}.json`,JSON.stringify({kommune:kom().navn,avis,dage:dageFor(avis),arrangementer:eksport()},null,2),'application/json');
 }
 </script>
+<!-- Fælles navigation midlertidigt skjult – fjern kommentaren for at vise den igen:
 <script src="https://tools.roberthendel.dk/nav/nav.js" defer></script>
+-->
 </body>
 </html>
