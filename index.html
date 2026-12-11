@@ -470,7 +470,7 @@ function norm(e,src){
   const ok=src==='fund'||src==='uge'?ja(e.krydstjekket):src==='moede'?(e.af==='søgning'?ja(e.krydstjekket):true):src==='raa'?!e.usikker:false;
   const sted=String(e.sted||'').trim();let titel=String(e.titel||'').split(/\s+[·|]\s+/)[0].trim();
   if(sted){const i=titel.toLowerCase().lastIndexOf(' på '+sted.toLowerCase());if(i>0&&i+4+sted.length===titel.length)titel=titel.slice(0,i).trim()}
-  return{dato:String(e.dato||''),start:normTid(e.start),slut:normTid(e.slut),titel,sted,kilde:String(e.kilde||e.url||(src==='kn'?'KultuNaut':'')),udsolgt:!!e.udsolgt,aflyst:!!e.aflyst,ok,src};
+  return{dato:String(e.dato||''),start:normTid(e.start),slut:normTid(e.slut),titel,sted,kilde:String(e.kilde||e.url||(src==='kn'?'KultuNaut':'')),kilde2:String(e.kilde2||''),mangler:String(e.mangler_krydstjek||''),udsolgt:!!e.udsolgt,aflyst:!!e.aflyst,ok,src};
 }
 function parseSpalte(txt,dates){
   const out=[];let dato=dates[0];
@@ -512,7 +512,7 @@ function saml(dates,fd,fundSrc){
   const appDoc=S.fund[appId()];if(appDoc&&Array.isArray(appDoc.arrangementer))appDoc.arrangementer.flatMap(delTider).forEach(e=>push(norm(e,'app')));
   (lok.raa||[]).forEach(e=>push(norm(e,'raa')));
   (lok.kn||[]).forEach(e=>push(norm(e,'kn')));
-  for(const e of out){const v=new Set(e.kilder.map(vaert));e.krydskilder=v.size>=2?[...v]:null;if(e.krydskilder)e.ok=true;e.links=[...new Set(e.kilder.map(x=>kildeLink(x)).filter(Boolean))];delete e.kilder;
+  for(const e of out){const v=new Set(e.kilder.map(vaert));e.krydskilder=v.size>=2?[...v]:null;if(e.krydskilder)e.ok=true;e.links=[...new Set(e.kilder.flatMap(x=>[kildeLink(x),/^https?:/i.test(x.kilde2||'')?x.kilde2:'']).filter(Boolean))];if(!e.mangler){const m=e.kilder.find(x=>x.mangler);if(m)e.mangler=m.mangler}delete e.kilder;
     e.tid=komId+'_'+hash(noegle(e));const t=S.tjek[e.tid];e.t=t||null;e.fjernet=false;
     e.autoOk=!!e.ok;
     if(t){if(t.status==='fjernet')e.fjernet=true;else if(t.status==='afvist')e.ok=false;else{if(t.status==='rettet'){if('start'in t)e.start=normTid(t.start);if('slut'in t)e.slut=normTid(t.slut);if(t.sted)e.sted=t.sted;if(t.kilde)e.kilde=t.kilde;if(t.titel)e.titel=t.titel}e.ok=true}}}
@@ -636,7 +636,11 @@ ${ev.map(e=>`- id: ${e.tid}
 SVAR
 Giv resultatet i ÉN kodeblok med JSON, som jeg indsætter i appen under "Indsæt et resultat i hånden":
 {"tjek":[{"id":"<id>","status":"ok" (alt stemmer) | "rettet" (tid/sted rettet) | "fjernet" (aflyst eller findes ikke),"start":"HH:MM","slut":"HH:MM" eller "","sted":"…","kilde":"https://… (officiel side)","note":"kort begrundelse"}]}
-Kan du ikke afgøre et arrangement, så udelad det og nævn det i en kort opsummering.${PROMPT_SLUT}`;
+Kan du ikke afgøre et arrangement, så udelad det fra JSON'en.
+
+Skriv til sidst afsnittet MANGLER KRYDSTJEK som almindelig tekst med én linje pr. arrangement, du ikke kunne bekræfte på stedets egen side:
+- dato kl. tid – titel, sted – grund – <link til den kilde, du fandt det i>
+Er alt bekræftet, så skriv "MANGLER KRYDSTJEK: ingen".${PROMPT_SLUT}`;
 }
 
 /* ---------- Claude ---------- */
@@ -808,7 +812,7 @@ function renderVerif(){renderFjernede();
     const k=lk?`<a class="kildelink" href="${esc(lk)}" target="_blank" rel="noopener" title="${esc(lk)}">${esc(kt)} ↗</a>`:esc(e.kilde||'–');
     const st=e.fjernet?'Fjernet':e.t?(e.t.status==='ok'?'OK':'Rettet')+(e.t.af==='claude'?' af Claude':''):'';
     const ids=(e.tids||[e.tid]).join(',');
-    const row=`<tr class="${e.fjernet?'fjern':''}${valgt.has(ids)?' valgt':''}"><td class="vk"><input type="checkbox" class="vaelg" data-ids="${esc(ids)}" data-dato="${e.dato}"${valgt.has(ids)?' checked':''} aria-label="Vælg ${esc(e.titel)}"></td><td>${esc(kort(e.dato))}</td><td class="t"${e.gange?' style="white-space:normal"':''}>${e.start?esc(tidFor(e)):'<span class="nej">[TJEK]</span>'}${e.gange&&e.gange.length>4?'<br><span class="mut" style="font-weight:400">'+esc(e.gange.map(g=>ft(g.start)).join(', '))+'</span>':''}</td><td>${esc(e.titel)} <span class="src">${srcNavn(e.src)}</span>${e.udsolgt?' <span class="tag uds">UDSOLGT</span>':''}</td><td>${esc(e.sted)}</td><td>${k}</td><td>${e.ok?'<span class="ja">ja</span>'+(e.krydskilder&&!e.t?'<br><span class="mut">krydskilder: '+esc(e.krydskilder.join(', '))+'</span>':''):'<span class="nej">nej</span>'}${st?' · '+esc(st):''}${e.t&&e.t.note?'<br><span class="mut">'+esc(e.t.note)+'</span>':''}</td><td><div class="handl">${knapper(e)}</div></td></tr>`;
+    const row=`<tr class="${e.fjernet?'fjern':''}${valgt.has(ids)?' valgt':''}"><td class="vk"><input type="checkbox" class="vaelg" data-ids="${esc(ids)}" data-dato="${e.dato}"${valgt.has(ids)?' checked':''} aria-label="Vælg ${esc(e.titel)}"></td><td>${esc(kort(e.dato))}</td><td class="t"${e.gange?' style="white-space:normal"':''}>${e.start?esc(tidFor(e)):'<span class="nej">[TJEK]</span>'}${e.gange&&e.gange.length>4?'<br><span class="mut" style="font-weight:400">'+esc(e.gange.map(g=>ft(g.start)).join(', '))+'</span>':''}</td><td>${esc(e.titel)} <span class="src">${srcNavn(e.src)}</span>${e.udsolgt?' <span class="tag uds">UDSOLGT</span>':''}</td><td>${esc(e.sted)}</td><td>${k}</td><td>${e.ok?'<span class="ja">ja</span>'+(e.krydskilder&&!e.t?'<br><span class="mut">krydskilder: '+esc(e.krydskilder.join(', '))+'</span>':''):'<span class="nej">nej</span>'+(e.mangler?'<br><span class="mut">'+esc(e.mangler)+'</span>':'')}${st?' · '+esc(st):''}${e.t&&e.t.note?'<br><span class="mut">'+esc(e.t.note)+'</span>':''}</td><td><div class="handl">${knapper(e)}</div></td></tr>`;
     const ret=retter===e.tid?`<tr><td colspan="8"><div class="retform"><label style="grid-column:1/-1">Titel<input id="rTitel" value="${esc(e.titel)}"></label>${e.gange?`<label style="grid-column:1/-1">Starttider (adskilt med komma)<input id="rTider" value="${esc(e.gange.map(g=>ft(g.start)).join(', '))}"></label>`:`<label>Tid<input id="rStart" type="time" value="${esc(e.start)}"></label><label>Slut<input id="rSlut" type="time" value="${esc(e.slut)}"></label>`}<label>Sted<input id="rSted" value="${esc(e.sted)}"></label><label>Kilde<input id="rKilde" value="${esc(e.kilde)}"></label><div class="knap"><button class="sm pri" data-gemret="${e.tid}">Gem og verificér</button><button class="sm red" data-fjernev="${e.tid}">Fjern fra spalten</button><button class="sm" data-annuller="1">Annullér</button></div></div></td></tr>`:'';
     return hoved+row+ret}).join('');
   const findes=new Set([...tb.querySelectorAll('.vaelg')].map(c=>c.dataset.ids));for(const x of[...valgt])if(!findes.has(x))valgt.delete(x);visMasse();
@@ -927,8 +931,10 @@ async function hentKultunaut(L2,fra,til){
     }catch(e){if(e.message==='kode')throw e;fejl='KultuNaut kunne ikke hentes';break}}
   return{events:fund.filter(e=>!L2.udenforKommune(e.sted,komId,CFG.kommuner)),ok,fejl,url};
 }
+/* KultuNaut-lister siger selv, hvilken kommune de viser ("… events i Faxe Kommune") */
+function knKommune(tekst){const m=String(tekst).match(/\bi\s+([A-ZÆØÅ][a-zæøå]+)\s+[Kk]ommune\b/);if(m){const k=CFG.kommuner.find(x=>normU(x.navn)===normU(m[1]));if(k)return k.id}return komId}
 $('knApp').onclick=async()=>{const tekst=$('knTekst').value.trim();const L2=await hentLib();
-  if(tekst){tilfoejKn(L2.kultunautEvents(tekst,{ref:IDAG,fra:avis}).filter(e=>!L2.udenforKommune(e.sted,komId,CFG.kommuner)));return}
+  if(tekst){const kk=knKommune(tekst);tilfoejKn(L2.kultunautEvents(tekst,{ref:IDAG,fra:avis}).filter(e=>!L2.udenforKommune(e.sted,kk,CFG.kommuner)),kk);return}
   if(!API.svar){visForkertAdresse();toast('Indsæt teksten fra KultuNaut – direkte hentning virker kun på Cloudflare-adressen');return}
   try{const r=await hentKultunaut(L2,avis,add(avis,8));
     $('knInfo').textContent=r.ok?`KultuNaut hentet direkte: ${r.ok} side(r), ${r.events.length} arrangementer i perioden.${r.fejl?' '+r.fejl+'.':''}`:(r.fejl||'Intet hentet')+' – brug i stedet "Browse KultuNaut", kopiér listen og sæt den ind.';
@@ -1100,12 +1106,12 @@ $('knHent').onclick=async e=>{
   const b=e.target;b.disabled=true;b.textContent='Claude læser …';
   const dates=[...dageFor(avis),...ugeFor(avis)];
   const r=await udtraek(tekst,dates,' Teksten er kopieret fra KultuNaut: tjek byen ved hvert arrangement, da områdefilteret ikke altid virker.');
-  b.disabled=false;b.textContent='Læs med Claude';if(!r)return;tilfoejKn(r);};
-function tilfoejKn(r){const dates=[...dageFor(avis),...ugeFor(avis)];
+  b.disabled=false;b.textContent='Læs med Claude';if(!r)return;tilfoejKn(r,knKommune(tekst));};
+function tilfoejKn(r,standard=komId){const dates=[...dageFor(avis),...ugeFor(avis)];
   const kendte=new Set([...saml(dageFor(avis),fundDoc(fundId()),'fund'),...saml(ugeFor(avis),fundDoc(ugeId()),'uge')].map(noegle));
   const lok={},fordelt={};let ny=0;
   for(const x of r){const n=norm(x,'kn');if(!dates.includes(n.dato)||!n.titel)continue;const k=noegle(n);if(kendte.has(k))continue;kendte.add(k);
-    const kid=hvorHoerer(n);(lok[kid]=lok[kid]||L(kid)).kn.push({dato:n.dato,start:n.start,slut:n.slut,titel:n.titel,sted:n.sted,udsolgt:n.udsolgt,kilde:'KultuNaut'});fordelt[kid]=(fordelt[kid]||0)+1;ny++}
+    const kid=hvorHoerer(n,standard);(lok[kid]=lok[kid]||L(kid)).kn.push({dato:n.dato,start:n.start,slut:n.slut,titel:n.titel,sted:n.sted,udsolgt:n.udsolgt,kilde:'KultuNaut'});fordelt[kid]=(fordelt[kid]||0)+1;ny++}
   for(const[kid,l]of Object.entries(lok))gemL(l,kid);
   $('knTekst').value='';toast(ny+' nye KultuNaut-fund (alle [TJEK])'+flyttetBesked(fordelt));render();
 }

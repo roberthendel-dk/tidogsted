@@ -26,6 +26,7 @@ Er avisen allerede angivet over denne tekst, så brug den.
 - Ingen priser, beskrivelser eller links i spalten.
 - [UDSOLGT] ved udsolgt. [TJEK] ved ikke-bekræftet eller manglende tid.
 - Hvert arrangement krydstjekkes på stedets egen officielle side. Samlekalendere (KultuNaut, Dit Næstved m.fl.) og billetsider tæller IKKE som officielle.
+- **Markér altid manglende krydstjek.** Kunne et arrangement ikke bekræftes på stedets egen side, så `"krydstjekket": false`, skriv kort hvorfor i `"mangler_krydstjek"` (fx "kun fundet på KultuNaut", "tid ikke bekræftet", "stedets side kan ikke åbnes") og giv linket til den kilde, du fandt det i, i `"kilde"`. Er det bekræftet, så `"kilde"` = linket til arrangementets egen side (ikke forsiden), og `"kilde2"` = linket til den anden kilde, hvis der er en.
 
 Format:
 
@@ -64,7 +65,7 @@ Repoet er `roberthendel-dk/tidogsted`. Skriv disse filer (kommune-id fx `naestve
 {"type":"spalte","kommune":"<id>","avis":"<AVIS>","dage":["<dag1>","<dag2>"],"opdateret":"<ISO-tid>","af":"automatisk",
  "spalte":"<færdig spaltetekst med dagsoverskrifter og \n mellem linjerne>",
  "note":"<hvert arrangement med 'Krydstjekket: ja/nej' og kilde, og tjeklisten pr. sted>",
- "arrangementer":[{"dato":"YYYY-MM-DD","start":"HH:MM eller tom","slut":"HH:MM eller tom","titel":"…","sted":"…","kilde":"https://… (officiel side)","krydstjekket":true,"udsolgt":false}],
+ "arrangementer":[{"dato":"YYYY-MM-DD","start":"HH:MM eller tom","slut":"HH:MM eller tom","titel":"…","sted":"…","kilde":"https://… (arrangementets egen side)","kilde2":"https://… eller tom","krydstjekket":true,"mangler_krydstjek":"tom – eller kort grund, når krydstjekket er false","udsolgt":false}],
  "tjekliste":[{"sted":"…","resultat":"…"}],
  "kilder":[{"navn":"…","url":"https://…"}]}
 ```
@@ -73,7 +74,7 @@ Repoet er `roberthendel-dk/tidogsted`. Skriv disse filer (kommune-id fx `naestve
 
 ```json
 {"type":"uge","kommune":"<id>","avis":"<AVIS>","dage":["…7 datoer…"],"opdateret":"<ISO-tid>","af":"automatisk",
- "arrangementer":[{"dato":"…","start":"…","slut":"…","titel":"…","sted":"…","kilde":"…","krydstjekket":false,"udsolgt":false}]}
+ "arrangementer":[{"dato":"…","start":"…","slut":"…","titel":"…","sted":"…","kilde":"…","kilde2":"…","krydstjekket":false,"mangler_krydstjek":"…","udsolgt":false}]}
 ```
 
 3. `data/moeder/<id>.json` – kommunens politiske møder. Læs filen, hvis den findes. Fjern møder før i dag, og erstat/tilføj møderne fra denne søgning (samme `id` = samme møde):
@@ -98,6 +99,12 @@ Giv hele resultatet i ÉN kodeblok med JSON, som brugeren indsætter i appen und
 ## E. Slut
 
 Afslut med en kort opsummering: avis(er), antal arrangementer, antal krydstjekket, møder fundet, og hvad der mangler. Gik noget galt med at gemme, så skriv det tydeligt øverst.
+
+Skriv derefter afsnittet **MANGLER KRYDSTJEK** som almindelig tekst (ikke kodeblok) med én linje pr. arrangement, der ikke er krydstjekket – også i ugen:
+
+`- Fredag den 27. november kl. 19.30 – Titel, Sted – grund – <link til kilden>`
+
+Er alt krydstjekket, så skriv "MANGLER KRYDSTJEK: ingen".
 
 
 ## Undtagelser
