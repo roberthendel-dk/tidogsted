@@ -169,6 +169,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
           <button type="button" data-ai="copilot">Søg med Microsoft Copilot</button>
         </div></details>
         <button id="forfra">Søg forfra</button>
+        <button id="nulstil" title="Fjerner alt indsat og hentet for kommunen i denne avis – fx hvis noget er havnet under den forkerte by">Nulstil kommunen</button>
         <button id="hentIgen">Hent resultat igen</button>
       </div>
       <div class="knap"><a id="knLink" class="knaplink" href="#" target="_blank" rel="noopener">Browse KultuNaut</a></div>
@@ -403,9 +404,16 @@ let avis=ls.get('ts:avis:'+IDAG,AVISER[0]);if(!AVISER.includes(avis))avis=AVISER
 /* manuelt valgt avis (gemmes, til man trykker "Til dags dato") */
 let avisManuel=ls.get('ts:avisManuel','');if(/^\d{4}-\d{2}-\d{2}$/.test(avisManuel)&&avisManuel>=add(IDAG,-60))avis=avisManuel;else avisManuel='';
 const kom=()=>CFG.kommuner.find(k=>k.id===komId)||CFG.kommuner[0];
-const lokKey=()=>'ts:'+komId+':'+avis;
-const L=()=>Object.assign({spalte:'',manuel:false,brugFund:true,raa:[],kn:[],raaTekst:''},ls.get(lokKey(),{}));
-const gemL=o=>ls.set(lokKey(),o);
+const lokKey=(k=komId)=>'ts:'+k+':'+avis;
+const L=(k=komId)=>Object.assign({spalte:'',manuel:false,brugFund:true,raa:[],kn:[],raaTekst:''},ls.get(lokKey(k),{}));
+const gemL=(o,k=komId)=>ls.set(lokKey(k),o);
+/* hvilken kommune hører et arrangement til? – ud fra byerne i stedet (fx "Haslev Bibliotek" → Faxe) */
+function hvorHoerer(e,standard=komId){const t=' '+normU((e.sted||'')+' '+(e.adresse||''))+' ';
+  for(const k of CFG.kommuner){if(k.id===standard)continue;
+    for(const by of [k.navn,...String(k.byer||'').split(',')].map(b=>normU(b)).filter(b=>b.length>2))if(t.includes(' '+by+' '))return k.id}
+  return standard}
+const komNavn=id=>(CFG.kommuner.find(k=>k.id===id)||{}).navn||id;
+function flyttetBesked(fordelt){const andre=Object.entries(fordelt).filter(([k,n])=>k!==komId&&n);return andre.length?' · lagt under '+andre.map(([k,n])=>n+' i '+komNavn(k)).join(', '):''}
 const fundId=()=>komId+'_'+avis;
 const ugeId=()=>komId+'_uge_'+avis;
 const appId=()=>komId+'_app_'+avis;
@@ -1055,6 +1063,13 @@ $('forfra').onclick=async()=>{
   const l=L();l.kn=[];gemL(l);
   try{if(S.fund[appId()])await store.del('fund',appId());delete S.fund[appId()]}catch(e){toast(e.message);return}
   render();sogUdenClaude()};
+/* Nulstil: fjern alt indsat og hentet for den valgte kommune i denne avis (nattens filer og dine OK'er bliver) */
+$('nulstil').onclick=async()=>{const b=$('nulstil');
+  if(!b.dataset.sikker){b.dataset.sikker='1';b.textContent='Tryk igen for at nulstille '+kom().navn;setTimeout(()=>{if(b.dataset.sikker){delete b.dataset.sikker;b.textContent='Nulstil kommunen'}},4000);return}
+  delete b.dataset.sikker;b.textContent='Nulstil kommunen';
+  await skriv(async()=>{for(const id of[fundId(),ugeId(),appId()])if(S.fund[id]){await store.del('fund',id);delete S.fund[id]}
+    gemL({spalte:'',manuel:false,brugFund:true,raa:[],kn:[],raaTekst:''});$('raa').value='';$('knTekst').value='';$('jsonInd').value=''},
+    kom().navn+' er nulstillet for '+avisNavn(avis).toLowerCase()+' – kun nattens søgning er tilbage')};
 function confirm2(){const b=$('forfra');if(b.dataset.sikker){delete b.dataset.sikker;b.textContent='Søg forfra';return true}
   b.dataset.sikker='1';b.textContent='Tryk igen for at søge forfra';setTimeout(()=>{if(b.dataset.sikker){delete b.dataset.sikker;b.textContent='Søg forfra'}},4000);return false}
 $('hentIgen').onclick=()=>opdater('Resultatet er hentet igen');
@@ -1066,12 +1081,19 @@ $('jsonGem').onclick=async()=>{
   const o=parseJson($('jsonInd').value);if(!o){toast('Det er ikke gyldig JSON');return}
   const job=[];const nu=new Date().toISOString();
   const fund=o.fund||(o.type==='spalte'?o:null),uge=o.uge||(o.type==='uge'?o:null);
-  if(fund)job.push(()=>store.put('fund',fundId(),{...fund,type:'spalte',kommune:komId,avis,opdateret:fund.opdateret||nu,af:'manuel'}));
-  if(uge)job.push(()=>store.put('fund',ugeId(),{...uge,type:'uge',kommune:komId,avis,opdateret:uge.opdateret||nu,af:'manuel'}));
-  for(const m of Array.isArray(o.moeder)?o.moeder:[]){if(!m||!m.dato||!m.titel)continue;const id=String(m.id||(komId+'_'+m.dato+'_'+normT(m.titel))).toLowerCase().replace(/[^a-z0-9._-]/g,'-').slice(0,150);job.push(()=>store.put('moeder',id,{...m,kommune:komId,af:'søgning'}))}
+  /* kommunen tages fra JSON'en, hvis den står der – ellers den valgte; hvert arrangement lægges under den by, stedet ligger i */
+  const kendtKom=v=>{const t=normU(v);const k=CFG.kommuner.find(x=>x.id===v||normU(x.navn)===t);return k?k.id:''};
+  const basis=kendtKom(o.kommune||(fund&&fund.kommune)||(uge&&uge.kommune)||'')||komId,fordelt={};
+  const fordel=(doc,type,idFn)=>{const grp={};for(const e of Array.isArray(doc.arrangementer)?doc.arrangementer:[]){const kid=kendtKom(e.kommune||'')||hvorHoerer(e,basis);(grp[kid]=grp[kid]||[]).push(e);fordelt[kid]=(fordelt[kid]||0)+1}
+    if(!Object.keys(grp).length)grp[basis]=[];
+    for(const[kid,arr]of Object.entries(grp)){const id=idFn(kid),gl=kid===basis?null:S.fund[id];
+      job.push(()=>store.put('fund',id,{...doc,type,kommune:kid,avis,arrangementer:gl&&Array.isArray(gl.arrangementer)?[...gl.arrangementer,...arr]:arr,opdateret:doc.opdateret||nu,af:'manuel'}))}};
+  if(fund)fordel(fund,'spalte',kid=>kid+'_'+avis);
+  if(uge)fordel(uge,'uge',kid=>kid+'_uge_'+avis);
+  for(const m of Array.isArray(o.moeder)?o.moeder:[]){if(!m||!m.dato||!m.titel)continue;const mk=kendtKom(m.kommune||'')||basis;const id=String(m.id||(mk+'_'+m.dato+'_'+normT(m.titel))).toLowerCase().replace(/[^a-z0-9._-]/g,'-').slice(0,150);job.push(()=>store.put('moeder',id,{...m,kommune:mk,af:'søgning'}))}
   for(const t of Array.isArray(o.tjek)?o.tjek:[]){if(!t||!t.id||!['ok','rettet','fjernet'].includes(t.status))continue;job.push(()=>store.put('tjek',String(t.id),{...t,kommune:komId,noegle:t.id,af:'claude',tid:nu}))}
   if(!job.length){toast('Fandt intet at gemme i JSON\'en');return}
-  try{for(const j of job)await j();$('jsonInd').value='';if(fund){const l=L();l.brugFund=true;l.manuel=false;gemL(l)}toast(job.length+' dokumenter gemt');render()}catch(e){toast(e.message)}
+  try{for(const j of job)await j();$('jsonInd').value='';if(fund){const l=L();l.brugFund=true;l.manuel=false;gemL(l)}toast(job.length+' dokumenter gemt'+flyttetBesked(fordelt)+(basis!==komId?' (JSON\'en var til '+komNavn(basis)+')':''));render()}catch(e){toast(e.message)}
 };
 $('knHent').onclick=async e=>{
   const tekst=$('knTekst').value.trim();if(!tekst){toast('Indsæt først teksten fra KultuNaut');return}
@@ -1080,9 +1102,12 @@ $('knHent').onclick=async e=>{
   const r=await udtraek(tekst,dates,' Teksten er kopieret fra KultuNaut: tjek byen ved hvert arrangement, da områdefilteret ikke altid virker.');
   b.disabled=false;b.textContent='Læs med Claude';if(!r)return;tilfoejKn(r);};
 function tilfoejKn(r){const dates=[...dageFor(avis),...ugeFor(avis)];
-  const l=L(),kendte=new Set([...saml(dageFor(avis),fundDoc(fundId()),'fund'),...saml(ugeFor(avis),fundDoc(ugeId()),'uge')].map(noegle));
-  let ny=0;for(const x of r){const n=norm(x,'kn');if(!dates.includes(n.dato)||!n.titel)continue;const k=noegle(n);if(kendte.has(k))continue;kendte.add(k);l.kn.push({dato:n.dato,start:n.start,slut:n.slut,titel:n.titel,sted:n.sted,udsolgt:n.udsolgt,kilde:'KultuNaut'});ny++}
-  gemL(l);$('knTekst').value='';toast(ny+' nye KultuNaut-fund (alle [TJEK])');render();
+  const kendte=new Set([...saml(dageFor(avis),fundDoc(fundId()),'fund'),...saml(ugeFor(avis),fundDoc(ugeId()),'uge')].map(noegle));
+  const lok={},fordelt={};let ny=0;
+  for(const x of r){const n=norm(x,'kn');if(!dates.includes(n.dato)||!n.titel)continue;const k=noegle(n);if(kendte.has(k))continue;kendte.add(k);
+    const kid=hvorHoerer(n);(lok[kid]=lok[kid]||L(kid)).kn.push({dato:n.dato,start:n.start,slut:n.slut,titel:n.titel,sted:n.sted,udsolgt:n.udsolgt,kilde:'KultuNaut'});fordelt[kid]=(fordelt[kid]||0)+1;ny++}
+  for(const[kid,l]of Object.entries(lok))gemL(l,kid);
+  $('knTekst').value='';toast(ny+' nye KultuNaut-fund (alle [TJEK])'+flyttetBesked(fordelt));render();
 }
 $('knFjern').onclick=()=>{const l=L();const n=l.kn.length;l.kn=[];gemL(l);toast(n+' KultuNaut-fund fjernet');render()};
 $('raa').oninput=e=>{const l=L();l.raaTekst=e.target.value;gemL(l)};
@@ -1092,7 +1117,9 @@ $('saet').onclick=async e=>{
   const r=await udtraek(tekst,dageFor(avis),' Står der ingen dato ved et arrangement, så brug '+avis+' og sæt usikker=true.');
   b.disabled=false;b.textContent='Sæt spalten med Claude';if(!r)return;saetRaa(r)};
 function saetRaa(r){
-  const l=L();l.raa=r.map(x=>({...x,dato:x.dato||avis})).filter(x=>dageFor(avis).includes(x.dato));l.manuel=false;gemL(l);toast(l.raa.length+' arrangementer sat i spalten');render();
+  const alle=r.map(x=>({...x,dato:x.dato||avis})).filter(x=>dageFor(avis).includes(x.dato)),fordelt={};
+  const l=L();l.raa=[];for(const x of alle){const kid=hvorHoerer(x);fordelt[kid]=(fordelt[kid]||0)+1;if(kid===komId)l.raa.push(x);else{const a=L(kid);a.raa=[...(a.raa||[]),x];gemL(a,kid)}}
+  l.manuel=false;gemL(l);toast(l.raa.length+' arrangementer sat i spalten'+flyttetBesked(fordelt));render();
 }
 $('raaFjern').onclick=()=>{const l=L();l.raa=[];gemL(l);toast('Rå arrangementer fjernet fra spalten');render()};
 $('orddeling').onclick=()=>{const l=L();const f=$('raa').value,ny=retOrddeling(f);$('raa').value=ny;l.raaTekst=ny;let n=+(f!==ny);
