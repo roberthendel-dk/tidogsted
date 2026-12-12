@@ -74,7 +74,7 @@ I appen (Kilder og byer → Undtagelser) kan du også tilføje undtagelser – d
 
 ## Søg med AI
 
-"Søg med AI" kopierer søgeopgaven. Sæt den ind i en ny chat i Claude, ChatGPT, Google Gemini eller Microsoft Copilot, slå websøgning til, og indsæt svaret (JSON-kodeblokken) under "Indsæt et resultat i hånden". "Søg forfra" smider de gamle fund fra "Søg uden Claude" og KultuNaut væk og søger igen.
+"Søg med AI" kopierer søgeopgaven. Sæt den ind i en ny chat i Claude, ChatGPT, Google Gemini, Microsoft Copilot, Perplexity eller Mistral Le Chat, slå websøgning til, og indsæt svaret (JSON-kodeblokken) under "Indsæt et resultat i hånden". "Søg forfra" smider de gamle fund fra "Søg uden Claude" og KultuNaut væk og søger igen.
 
 ## Menuen
 

@@ -168,13 +168,15 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
           <button type="button" data-ai="chatgpt">Søg med ChatGPT</button>
           <button type="button" data-ai="gemini">Søg med Google Gemini</button>
           <button type="button" data-ai="copilot">Søg med Microsoft Copilot</button>
+          <button type="button" data-ai="perplexity">Søg med Perplexity</button>
+          <button type="button" data-ai="mistral">Søg med Mistral Le Chat</button>
         </div></details>
         <button id="forfra">Søg forfra</button>
         <button id="nulstil" title="Fjerner alt indsat og hentet for kommunen i denne avis – fx hvis noget er havnet under den forkerte by">Nulstil kommunen</button>
         <button id="hentIgen">Hent resultat igen</button>
       </div>
       <div class="knap"><a id="knLink" class="knaplink" href="#" target="_blank" rel="noopener">Browse KultuNaut</a></div>
-      <p class="mut">Søgningen kører automatisk hver morgen mandag–lørdag og lægger resultatet ind på siden. "Søg uden Claude" henter og læser de faste steders sider og dine ekstra URL'er med det samme. "Søg med AI" kopierer søgeopgaven til Claude, ChatGPT, Gemini eller Copilot – sæt den ind i en ny chat, og indsæt svaret under "Indsæt et resultat i hånden". "Søg forfra" smider de gamle fund uden AI væk og søger igen.</p><p id="appStatus" class="mut"></p>
+      <p class="mut">Søgningen kører automatisk hver morgen mandag–lørdag og lægger resultatet ind på siden. "Søg uden Claude" henter og læser de faste steders sider og dine ekstra URL'er med det samme. "Søg med AI" kopierer søgeopgaven til Claude, ChatGPT, Gemini, Copilot, Perplexity eller Mistral – sæt den ind i en ny chat, og indsæt svaret under "Indsæt et resultat i hånden". "Søg forfra" smider de gamle fund uden AI væk og søger igen.</p><p id="appStatus" class="mut"></p>
       <details><summary>Indsæt et resultat i hånden (JSON)</summary>
         <p class="mut">Indsæt den JSON-kodeblok, som søgechatten gav dig.</p>
         <textarea id="jsonInd" placeholder='{"type":"spalte", …}'></textarea>
@@ -248,6 +250,8 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
           <button type="button" data-ai="chatgpt" data-uge="1">Søg med ChatGPT</button>
           <button type="button" data-ai="gemini" data-uge="1">Søg med Google Gemini</button>
           <button type="button" data-ai="copilot" data-uge="1">Søg med Microsoft Copilot</button>
+          <button type="button" data-ai="perplexity" data-uge="1">Søg med Perplexity</button>
+          <button type="button" data-ai="mistral" data-uge="1">Søg med Mistral Le Chat</button>
         </div></details><button id="ugeHent">Hent resultat igen</button></div>
   </div>
   <div id="ugeGrid" class="ugegrid"></div>
@@ -1066,7 +1070,7 @@ $('avisValg').onchange=e=>{if(e.target.name==='avis'){ls.set('ts:avis:'+IDAG,e.t
     skiftAvis(d);toast('Viser '+avisNavn(d).toLowerCase()+' '+fra(d).getDate()+'. '+MDR[fra(d).getMonth()])}};
 $('avisValg').onclick=e=>{if(e.target.id!=='avisIdag')return;avisManuel='';ls.set('ts:avisManuel','');const a=ls.get('ts:avis:'+IDAG,AVISER[0]);skiftAvis(AVISER.includes(a)?a:AVISER[0]);toast('Tilbage til dags dato')};
 /* Søg med AI: kopierer opgaven til den valgte tjeneste (åbner ikke noget) */
-const AI={claude:{navn:'Claude',url:'https://claude.ai/new'},chatgpt:{navn:'ChatGPT',url:'https://chatgpt.com/'},gemini:{navn:'Google Gemini',url:'https://gemini.google.com/app'},copilot:{navn:'Microsoft Copilot',url:'https://copilot.microsoft.com/'}};
+const AI={claude:{navn:'Claude',url:'https://claude.ai/new'},chatgpt:{navn:'ChatGPT',url:'https://chatgpt.com/'},gemini:{navn:'Google Gemini',url:'https://gemini.google.com/app'},copilot:{navn:'Microsoft Copilot',url:'https://copilot.microsoft.com/'},perplexity:{navn:'Perplexity',url:'https://www.perplexity.ai/'},mistral:{navn:'Mistral Le Chat',url:'https://chat.mistral.ai/'}};
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-ai]');
   document.querySelectorAll('.aimenu[open]').forEach(d=>{if(!d.contains(e.target))d.open=false});if(!b)return;
   const a=AI[b.dataset.ai],uge=!!b.dataset.uge;b.closest('details').open=false;
