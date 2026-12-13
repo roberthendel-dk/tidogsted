@@ -1,7 +1,7 @@
 {
- "opdateret": "2026-12-12T04:04:04.935Z",
- "fra": "2026-12-12",
- "til": "2026-12-22",
+ "opdateret": "2026-12-13T04:21:49.762Z",
+ "fra": "2026-12-13",
+ "til": "2026-12-23",
  "urler": [
   {
    "id": "naestved_1ca2xv0",
@@ -20,7 +20,7 @@
    "aendret": false,
    "sidstAendret": "2026-11-30T03:41:29.279Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:41.224Z"
+   "tjekket": "2026-12-13T04:20:49.407Z"
   },
   {
    "id": "faxe_tm5hjg",
@@ -39,7 +39,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:41.225Z"
+   "tjekket": "2026-12-13T04:20:49.407Z"
   },
   {
    "id": "faxe_13m70kf",
@@ -58,7 +58,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:41.225Z"
+   "tjekket": "2026-12-13T04:20:49.407Z"
   },
   {
    "id": "naestved_1xiolqt",
@@ -77,7 +77,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:41.225Z"
+   "tjekket": "2026-12-13T04:20:49.407Z"
   },
   {
    "id": "naestved_18ui9ws",
@@ -96,7 +96,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:42.455Z"
+   "tjekket": "2026-12-13T04:20:50.792Z"
   },
   {
    "id": "naestved_16q6abd",
@@ -115,7 +115,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:42.455Z"
+   "tjekket": "2026-12-13T04:20:50.792Z"
   },
   {
    "id": "naestved_1awnhit",
@@ -134,7 +134,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:42.455Z"
+   "tjekket": "2026-12-13T04:20:50.792Z"
   },
   {
    "id": "naestved_1x2ww73",
@@ -153,7 +153,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:42.455Z"
+   "tjekket": "2026-12-13T04:20:50.792Z"
   },
   {
    "id": "naestved_2ui1nj",
@@ -172,7 +172,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:43.858Z"
+   "tjekket": "2026-12-13T04:20:52.978Z"
   },
   {
    "id": "naestved_1heygoy",
@@ -191,7 +191,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:43.858Z"
+   "tjekket": "2026-12-13T04:20:52.978Z"
   },
   {
    "id": "naestved_15kik3u",
@@ -207,10 +207,10 @@
    "ok": true,
    "fejl": "",
    "hash": "12563fd763a0cb3e",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-12T04:02:43.858Z",
    "antal": 1,
-   "tjekket": "2026-12-12T04:02:43.858Z"
+   "tjekket": "2026-12-13T04:20:52.978Z"
   },
   {
    "id": "faxe_qk8ifa",
@@ -226,10 +226,10 @@
    "ok": true,
    "fejl": "",
    "hash": "d98c3f9750141d3f",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-12T04:02:43.858Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:43.858Z"
+   "tjekket": "2026-12-13T04:20:52.978Z"
   },
   {
    "id": "faxe_1mpskni",
@@ -248,7 +248,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:45.040Z"
+   "tjekket": "2026-12-13T04:20:54.128Z"
   },
   {
    "id": "faxe_137giiz",
@@ -267,7 +267,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:45.040Z"
+   "tjekket": "2026-12-13T04:20:54.128Z"
   },
   {
    "id": "faxe_1lha8wv",
@@ -286,7 +286,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:45.040Z"
+   "tjekket": "2026-12-13T04:20:54.128Z"
   },
   {
    "id": "faxe_184eudb",
@@ -305,7 +305,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:45.040Z"
+   "tjekket": "2026-12-13T04:20:54.128Z"
   },
   {
    "id": "faxe_wi6dzi",
@@ -324,7 +324,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:46.721Z"
+   "tjekket": "2026-12-13T04:20:55.698Z"
   },
   {
    "id": "naestved_vxzsl2",
@@ -343,7 +343,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:46.721Z"
+   "tjekket": "2026-12-13T04:20:55.699Z"
   },
   {
    "id": "naestved_12v1m8m",
@@ -362,7 +362,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 6,
-   "tjekket": "2026-12-12T04:02:46.721Z"
+   "tjekket": "2026-12-13T04:20:55.699Z"
   },
   {
    "id": "naestved_6h78qu",
@@ -377,11 +377,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "928d5a9319400d42",
+   "hash": "375bb5aa0c596b6e",
    "aendret": true,
-   "sidstAendret": "2026-12-12T04:02:46.725Z",
+   "sidstAendret": "2026-12-13T04:20:55.701Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:46.725Z"
+   "tjekket": "2026-12-13T04:20:55.701Z"
   },
   {
    "id": "naestved_1xokf3c",
@@ -397,10 +397,10 @@
    "ok": true,
    "fejl": "",
    "hash": "92357356adf7b080",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-12T04:02:48.529Z",
    "antal": 5,
-   "tjekket": "2026-12-12T04:02:48.529Z"
+   "tjekket": "2026-12-13T04:20:57.315Z"
   },
   {
    "id": "faxe_18docoy",
@@ -419,7 +419,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:48.529Z"
+   "tjekket": "2026-12-13T04:20:57.315Z"
   },
   {
    "id": "naestved_806eku",
@@ -433,11 +433,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "5cb61adf3d49da31",
+   "hash": "a5f419ea18aa166a",
    "aendret": true,
-   "sidstAendret": "2026-12-12T04:02:48.529Z",
-   "antal": 20,
-   "tjekket": "2026-12-12T04:02:48.529Z"
+   "sidstAendret": "2026-12-13T04:20:57.315Z",
+   "antal": 13,
+   "tjekket": "2026-12-13T04:20:57.315Z"
   },
   {
    "id": "naestved_bil89z",
@@ -455,7 +455,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-08T03:37:08.873Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:48.532Z"
+   "tjekket": "2026-12-13T04:20:57.318Z"
   },
   {
    "id": "naestved_1myv3w9",
@@ -469,11 +469,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "958b2b50c5d009fe",
+   "hash": "876a074b0f2059c8",
    "aendret": true,
-   "sidstAendret": "2026-12-12T04:02:50.314Z",
+   "sidstAendret": "2026-12-13T04:20:59.327Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:50.314Z"
+   "tjekket": "2026-12-13T04:20:59.327Z"
   },
   {
    "id": "naestved_oa8pzz",
@@ -491,7 +491,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:50.314Z"
+   "tjekket": "2026-12-13T04:20:59.327Z"
   },
   {
    "id": "naestved_1uicdw1",
@@ -506,10 +506,10 @@
    "ok": true,
    "fejl": "",
    "hash": "a76c3c814f1dfdf7",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-12T04:02:50.314Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:50.314Z"
+   "tjekket": "2026-12-13T04:20:59.327Z"
   },
   {
    "id": "naestved_1cz9p7l",
@@ -527,7 +527,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-11T04:10:08.965Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:50.314Z"
+   "tjekket": "2026-12-13T04:20:59.327Z"
   },
   {
    "id": "naestved_17ewm19",
@@ -545,7 +545,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-08T03:37:11.122Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:58.956Z"
+   "tjekket": "2026-12-13T04:21:03.031Z"
   },
   {
    "id": "naestved_1wm588w",
@@ -563,7 +563,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-09T03:58:27.699Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:58.956Z"
+   "tjekket": "2026-12-13T04:21:03.031Z"
   },
   {
    "id": "naestved_1bo6ins",
@@ -581,7 +581,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:58.956Z"
+   "tjekket": "2026-12-13T04:21:03.031Z"
   },
   {
    "id": "naestved_1emls8i",
@@ -599,7 +599,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:02:58.956Z"
+   "tjekket": "2026-12-13T04:21:03.031Z"
   },
   {
    "id": "faxe_1yu12ib",
@@ -613,11 +613,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "163567cd0e34cc8d",
-   "aendret": false,
-   "sidstAendret": "2026-12-11T04:10:18.976Z",
-   "antal": 10,
-   "tjekket": "2026-12-12T04:03:07.417Z"
+   "hash": "0b0e4f8859411c9b",
+   "aendret": true,
+   "sidstAendret": "2026-12-13T04:21:06.303Z",
+   "antal": 9,
+   "tjekket": "2026-12-13T04:21:06.303Z"
   },
   {
    "id": "faxe_8refl1",
@@ -635,7 +635,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-02T04:43:08.101Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:07.421Z"
+   "tjekket": "2026-12-13T04:21:06.305Z"
   },
   {
    "id": "faxe_1veuu7s",
@@ -653,7 +653,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:07.421Z"
+   "tjekket": "2026-12-13T04:21:06.305Z"
   },
   {
    "id": "faxe_equgnm",
@@ -671,7 +671,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:07.421Z"
+   "tjekket": "2026-12-13T04:21:06.305Z"
   },
   {
    "id": "faxe_h5n9po",
@@ -689,7 +689,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-07T03:39:24.890Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:08.620Z"
+   "tjekket": "2026-12-13T04:21:07.641Z"
   },
   {
    "id": "vordingborg_d91am4",
@@ -707,7 +707,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-08T03:37:20.906Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:08.620Z"
+   "tjekket": "2026-12-13T04:21:07.641Z"
   },
   {
    "id": "vordingborg_7qi1h8",
@@ -721,11 +721,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "2e58a386460907a5",
-   "aendret": false,
-   "sidstAendret": "2026-12-11T04:10:20.432Z",
-   "antal": 11,
-   "tjekket": "2026-12-12T04:03:08.620Z"
+   "hash": "b025b51e0d50056d",
+   "aendret": true,
+   "sidstAendret": "2026-12-13T04:21:07.641Z",
+   "antal": 8,
+   "tjekket": "2026-12-13T04:21:07.641Z"
   },
   {
    "id": "vordingborg_7m2ptm",
@@ -743,7 +743,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-09T03:58:32.857Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:08.623Z"
+   "tjekket": "2026-12-13T04:21:07.642Z"
   },
   {
    "id": "vordingborg_14t7x06",
@@ -761,7 +761,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:14.090Z"
+   "tjekket": "2026-12-13T04:21:12.935Z"
   },
   {
    "id": "vordingborg_1et7dsg",
@@ -779,7 +779,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-11T04:10:24.692Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:14.090Z"
+   "tjekket": "2026-12-13T04:21:12.935Z"
   },
   {
    "id": "slagelse_x7p192",
@@ -793,11 +793,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "0df8a881d2aed8f9",
+   "hash": "d0bf1bd2f5e45f72",
    "aendret": true,
-   "sidstAendret": "2026-12-12T04:03:14.090Z",
+   "sidstAendret": "2026-12-13T04:21:12.935Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:14.090Z"
+   "tjekket": "2026-12-13T04:21:12.935Z"
   },
   {
    "id": "slagelse_10o9j",
@@ -811,11 +811,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "53e100dd96ee1bb5",
+   "hash": "c4ae05143d38af5c",
    "aendret": true,
-   "sidstAendret": "2026-12-12T04:03:14.090Z",
+   "sidstAendret": "2026-12-13T04:21:12.935Z",
    "antal": 3,
-   "tjekket": "2026-12-12T04:03:14.090Z"
+   "tjekket": "2026-12-13T04:21:12.935Z"
   },
   {
    "id": "slagelse_scfcpq",
@@ -829,11 +829,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "4992e95e1cb132cb",
+   "hash": "e2743ef1a64d422f",
    "aendret": true,
-   "sidstAendret": "2026-12-12T04:03:18.161Z",
+   "sidstAendret": "2026-12-13T04:21:15.922Z",
    "antal": 1,
-   "tjekket": "2026-12-12T04:03:18.161Z"
+   "tjekket": "2026-12-13T04:21:15.922Z"
   },
   {
    "id": "slagelse_1airovc",
@@ -851,7 +851,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:18.161Z"
+   "tjekket": "2026-12-13T04:21:15.922Z"
   },
   {
    "id": "slagelse_dh66xn",
@@ -869,7 +869,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-10T04:15:28.587Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:18.161Z"
+   "tjekket": "2026-12-13T04:21:15.922Z"
   },
   {
    "id": "soroe_v5r7qa",
@@ -887,7 +887,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-07T03:39:34.297Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:18.161Z"
+   "tjekket": "2026-12-13T04:21:15.922Z"
   },
   {
    "id": "soroe_juwbdg",
@@ -905,7 +905,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-11T04:10:40.187Z",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:23.157Z"
+   "tjekket": "2026-12-13T04:21:19.544Z"
   },
   {
    "id": "soroe_1kmk3rj",
@@ -923,7 +923,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-11T04:10:40.187Z",
    "antal": 4,
-   "tjekket": "2026-12-12T04:03:23.158Z"
+   "tjekket": "2026-12-13T04:21:19.544Z"
   },
   {
    "id": "soroe_dw8wow",
@@ -941,7 +941,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:23.158Z"
+   "tjekket": "2026-12-13T04:21:19.546Z"
   },
   {
    "id": "soroe_1ip3rlx",
@@ -959,49 +959,49 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-12T04:03:23.158Z"
+   "tjekket": "2026-12-13T04:21:19.546Z"
   }
  ],
  "kultunaut": [
   {
    "kommune": "naestved",
    "ok": true,
-   "sider": 15,
-   "antal": 238,
+   "sider": 13,
+   "antal": 170,
    "fejl": "",
-   "tjekket": "2026-12-12T04:03:34.710Z"
+   "tjekket": "2026-12-13T04:21:27.113Z"
   },
   {
    "kommune": "faxe",
    "ok": true,
-   "sider": 2,
-   "antal": 14,
+   "sider": 6,
+   "antal": 42,
    "fejl": "",
-   "tjekket": "2026-12-12T04:03:35.935Z"
+   "tjekket": "2026-12-13T04:21:30.152Z"
   },
   {
    "kommune": "vordingborg",
    "ok": true,
-   "sider": 5,
-   "antal": 37,
+   "sider": 4,
+   "antal": 24,
    "fejl": "",
-   "tjekket": "2026-12-12T04:03:40.162Z"
+   "tjekket": "2026-12-13T04:21:32.451Z"
   },
   {
    "kommune": "slagelse",
    "ok": true,
    "sider": 25,
-   "antal": 315,
+   "antal": 304,
    "fejl": "",
-   "tjekket": "2026-12-12T04:03:59.345Z"
+   "tjekket": "2026-12-13T04:21:45.519Z"
   },
   {
    "kommune": "soroe",
    "ok": true,
    "sider": 8,
-   "antal": 45,
+   "antal": 44,
    "fejl": "",
-   "tjekket": "2026-12-12T04:04:04.706Z"
+   "tjekket": "2026-12-13T04:21:49.505Z"
   }
  ],
  "arrangementer": [
@@ -1160,97 +1160,6 @@
    "krydstjekket": false,
    "fra": "Næstved Storcenter",
    "urlId": "naestved_1xokf3c"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "10:00",
-   "slut": "10:40",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "Parkeringsplads ved Gl. Ridehus",
-   "kilde": "https://www.naesbib.dk/naestved-bibliotek/arrangementer/quiz-og-gaming/escape-room-fra-13-ar/2026-12-12-4",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Næstved Bibliotek",
-   "urlId": "naestved_806eku"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "10:40",
-   "slut": "11:20",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "Parkeringsplads ved Gl. Ridehus",
-   "kilde": "https://www.naesbib.dk/naestved-bibliotek/arrangementer/quiz-og-gaming/escape-room-fra-13-ar/2026-12-12",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Næstved Bibliotek",
-   "urlId": "naestved_806eku"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "11:00",
-   "slut": "11:30",
-   "titel": "Lørdagsaktivitet i Børnebiblioteket",
-   "sted": "Næstved Bibliotek",
-   "kilde": "https://www.naesbib.dk/naestved-bibliotek/arrangementer/lordagsaktivitet-i-bornebiblioteket/2026-12-12",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Næstved Bibliotek",
-   "urlId": "naestved_806eku"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "11:20",
-   "slut": "12:00",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "Parkeringsplads ved Gl. Ridehus",
-   "kilde": "https://www.naesbib.dk/naestved-bibliotek/arrangementer/quiz-og-gaming/escape-room-fra-13-ar/2026-12-12-0",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Næstved Bibliotek",
-   "urlId": "naestved_806eku"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "12:00",
-   "slut": "12:40",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "Parkeringsplads ved Gl. Ridehus",
-   "kilde": "https://www.naesbib.dk/naestved-bibliotek/arrangementer/quiz-og-gaming/escape-room-fra-13-ar/2026-12-12-1",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Næstved Bibliotek",
-   "urlId": "naestved_806eku"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "13:20",
-   "slut": "14:00",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "Parkeringsplads ved Gl. Ridehus",
-   "kilde": "https://www.naesbib.dk/naestved-bibliotek/arrangementer/quiz-og-gaming/escape-room-fra-13-ar/2026-12-12-2",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Næstved Bibliotek",
-   "urlId": "naestved_806eku"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "14:00",
-   "slut": "14:40",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "Parkeringsplads ved Gl. Ridehus",
-   "kilde": "https://www.naesbib.dk/naestved-bibliotek/arrangementer/quiz-og-gaming/escape-room-fra-13-ar/2026-12-12-3",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Næstved Bibliotek",
-   "urlId": "naestved_806eku"
   },
   {
    "kommune": "naestved",
@@ -1449,19 +1358,6 @@
   },
   {
    "kommune": "faxe",
-   "dato": "2026-12-14",
-   "start": "10:00",
-   "slut": "10:30",
-   "titel": "Film for de små",
-   "sted": "Haslev Bibliotek",
-   "kilde": "https://www.faxebibliotek.dk/haslev-bibliotek/arrangementer/born/film-de-sma/2026-12-14",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Haslev Bibliotek",
-   "urlId": "faxe_1yu12ib"
-  },
-  {
-   "kommune": "faxe",
    "dato": "2026-12-15",
    "start": "10:00",
    "slut": "10:30",
@@ -1550,45 +1446,6 @@
    "krydstjekket": false,
    "fra": "Haslev Bibliotek",
    "urlId": "faxe_1yu12ib"
-  },
-  {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
-   "start": "10:00",
-   "slut": "11:00",
-   "titel": "Honninghjerter med Farmor på Lundby Bibliotek",
-   "sted": "Lundby Bibliotek",
-   "kilde": "https://www.vordingborgbibliotekerne.dk/lundby-bibliotek/arrangementer/born-unge/honninghjerter-med-farmor-pa-lundby-bibliotek/2026-12-12",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Vordingborg Bibliotek",
-   "urlId": "vordingborg_7qi1h8"
-  },
-  {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
-   "start": "11:00",
-   "slut": "11:40",
-   "titel": "En rigtig nisse",
-   "sted": "Vordingborg Bibliotek",
-   "kilde": "https://www.vordingborgbibliotekerne.dk/vordingborg-bibliotek/arrangementer/born-unge/en-rigtig-nisse",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Vordingborg Bibliotek",
-   "urlId": "vordingborg_7qi1h8"
-  },
-  {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
-   "start": "11:00",
-   "slut": "12:00",
-   "titel": "Honninghjerter med Farmor på Lundby Bibliotek",
-   "sted": "Lundby Bibliotek",
-   "kilde": "https://www.vordingborgbibliotekerne.dk/lundby-bibliotek/arrangementer/born-unge/honninghjerter-med-farmor-pa-lundby-bibliotek/2026-12-12-0",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Vordingborg Bibliotek",
-   "urlId": "vordingborg_7qi1h8"
   },
   {
    "kommune": "vordingborg",
@@ -1735,7 +1592,7 @@
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
+   "dato": "2026-12-13",
    "start": "10:00",
    "slut": "17:00",
    "titel": "Gratis juleklip med genbrug og glimmer",
@@ -1800,300 +1657,12 @@
   },
   {
    "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "10:00",
-   "slut": "10:40",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "GL. RIDEHUS v. Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "10:40",
-   "slut": "",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "GL. RIDEHUS v. Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "11:20",
-   "slut": "",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "GL. RIDEHUS v. Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "12:00",
-   "slut": "",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "GL. RIDEHUS v. Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "13:20",
-   "slut": "",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "GL. RIDEHUS v. Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "14:00",
-   "slut": "",
-   "titel": "Escape Room (fra 13 år)",
-   "sted": "GL. RIDEHUS v. Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "11:00",
-   "slut": "",
-   "titel": "Fast Lizzies Jul",
-   "sted": "Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "13:00",
-   "slut": "",
-   "titel": "Fast Lizzies Jul",
-   "sted": "Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "11:00",
-   "slut": "11:30",
-   "titel": "Lørdagsaktivitet i Børnebiblioteket",
-   "sted": "Næstved Bibliotek og Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "14:00",
-   "slut": "",
-   "titel": "Julekomedien: Hvordan det alligevel blev Jul",
-   "sted": "Holmegaard Amatørteater",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-12",
-   "start": "16:00",
-   "slut": "",
-   "titel": "Endnu Et Vintermareridt",
-   "sted": "Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
    "dato": "2026-12-13",
    "start": "09:00",
    "slut": "12:40",
    "titel": "Cykelmotion",
    "sted": "Næstved Kommune",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:00",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Sct. Peders Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:00",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Holsted Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:00",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Skt. Jørgens Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:00",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Sct. Mortens Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "",
-   "slut": "",
-   "titel": "3.",
-   "sted": "Advent Gudstjeneste ved Henning Marcher",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:00",
-   "slut": "11:00",
-   "titel": "Søn.",
-   "sted": "Herlufsholm Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:00",
-   "slut": "11:00",
-   "titel": "Søn.",
-   "sted": "Sct. Peders Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:30",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Herlufmagle Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:30",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Næsby Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:30",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Holme Olstrup Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:30",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Fensmark Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:30",
-   "slut": "11:00",
-   "titel": "Søn.",
-   "sted": "Fodby Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-13",
-   "start": "10:30",
-   "slut": "11:30",
-   "titel": "Søn.",
-   "sted": "Fuglebjerg Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2105,7 +1674,7 @@
    "slut": "",
    "titel": "Faster Lizzies Jul",
    "sted": "Grønnegades Kaserne Kulturcenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2117,7 +1686,7 @@
    "slut": "",
    "titel": "Gospelkorets Julekoncert",
    "sted": "Vallensved Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2129,7 +1698,7 @@
    "slut": "",
    "titel": "Gospelkorets Julekoncert - Vallensved kirke",
    "sted": "Vallensved Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2141,7 +1710,7 @@
    "slut": "",
    "titel": "Julekomedien: Hvordan det alligevel blev Jul",
    "sted": "Holmegaard Amatørteater",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2153,7 +1722,7 @@
    "slut": "17:00",
    "titel": "Cirkus Baldoni",
    "sted": "Herlufsholm Idrætscenter",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2165,7 +1734,7 @@
    "slut": "19:00",
    "titel": "Luciaoptog",
    "sted": "Everdrup Præstegård",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2177,7 +1746,7 @@
    "slut": "",
    "titel": "Katten med Hatten - Med dansk tale",
    "sted": "Glumsø Biograf & Kulturhus",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=61&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2189,7 +1758,7 @@
    "slut": "",
    "titel": "Focker In-Law",
    "sted": "Glumsø Biograf & Kulturhus",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=73&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2201,7 +1770,7 @@
    "slut": "21:30",
    "titel": "Julestemning, historie og hygge i Lübeck - med Søren Fahnøe som guide",
    "sted": "Rådmandshavens P-plads",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2213,7 +1782,7 @@
    "slut": "10:30",
    "titel": "Jul i lyttebiografen",
    "sted": "Næstved Bibliotek og Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2225,7 +1794,7 @@
    "slut": "",
    "titel": "Stilhedsmeditation",
    "sted": "Skt. Jørgens Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2237,7 +1806,7 @@
    "slut": "16:00",
    "titel": "Kom og få hjælp til bibliotekets nye apps",
    "sted": "Næstved Bibliotek og Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=121&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2249,7 +1818,7 @@
    "slut": "21:00",
    "titel": "Julesorg - en samtaleaften om det der tynger, når lysene tændes",
    "sted": "Gl. Ridehus og Musikstalden",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=121&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2261,7 +1830,7 @@
    "slut": "10:00",
    "titel": "Sangkuffert for de mindste",
    "sted": "Næstved Bibliotek og Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2273,7 +1842,7 @@
    "slut": "",
    "titel": "Morgensang",
    "sted": "Holsted Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2285,7 +1854,7 @@
    "slut": "18:00",
    "titel": "Vi synger julesange",
    "sted": "Skt Peders Kapel",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2297,7 +1866,7 @@
    "slut": "21:30",
    "titel": "En dansk journalist og Stasi-agent",
    "sted": "Gl. Ridehus og Musikstalden",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=121&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2309,19 +1878,55 @@
    "slut": "",
    "titel": "Den sidste cykeltur",
    "sted": "Glumsø Biograf & Kulturhus",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=157&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=133&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
-   "kommune": "faxe",
-   "dato": "2026-12-12",
-   "start": "10:00",
-   "slut": "15:00",
-   "titel": "Loppemarked for Palæstina",
-   "sted": "Haslev Bibliotek & Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Faxe-storkommune&",
+   "kommune": "naestved",
+   "dato": "2026-12-17",
+   "start": "09:45",
+   "slut": "",
+   "titel": "Morgensang",
+   "sted": "Sct. Mortens Kirke",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=N%C3%A6stved-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "naestved",
+   "dato": "2026-12-17",
+   "start": "12:00",
+   "slut": "",
+   "titel": "Hyggeklub",
+   "sted": "Sct. Mortens Sognegaard",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=N%C3%A6stved-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "naestved",
+   "dato": "2026-12-17",
+   "start": "18:00",
+   "slut": "20:00",
+   "titel": "Træning på racercykel",
+   "sted": "Rådmandshavens P-plads",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=N%C3%A6stved-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "naestved",
+   "dato": "2026-12-17",
+   "start": "18:00",
+   "slut": "20:00",
+   "titel": "Cykelmotion",
+   "sted": "Rådmandshaven",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2333,91 +1938,163 @@
    "slut": "16:30",
    "titel": "Fyldte chokolader - Søndagsworkshop",
    "sted": "Nordskovskolen",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Faxe-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Faxe-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
+   "kommune": "faxe",
+   "dato": "2026-12-14",
    "start": "10:00",
-   "slut": "11:00",
-   "titel": "Honninghjerter med Farmor på Lundby Bibliotek",
-   "sted": "Lundby Bibliotek",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
+   "slut": "10:30",
+   "titel": "Film for de små",
+   "sted": "Haslev Bibliotek & Borgerservice",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Faxe-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
-   "start": "11:00",
-   "slut": "",
-   "titel": "Honninghjerter med Farmor på Lundby Bibliotek",
-   "sted": "Lundby Bibliotek",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
+   "kommune": "faxe",
+   "dato": "2026-12-14",
+   "start": "15:15",
+   "slut": "16:30",
+   "titel": "Yin yoga (mandage 15:15-16:30)",
+   "sted": "HJERTERUMMET YOGA",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Faxe-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
-   "start": "11:00",
-   "slut": "11:40",
-   "titel": "En rigtig nisse",
-   "sted": "Vordingborg Bibliotekerne",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
+   "kommune": "faxe",
+   "dato": "2026-12-14",
+   "start": "15:15",
+   "slut": "16:30",
+   "titel": "Yin yoga - mandage",
+   "sted": "HJERTERUMMET YOGA",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Faxe-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
-   "start": "11:00",
+   "kommune": "faxe",
+   "dato": "2026-12-14",
+   "start": "17:15",
+   "slut": "18:30",
+   "titel": "Flow yoga - hver mandag",
+   "sted": "HJERTERUMMET YOGA",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Faxe-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "faxe",
+   "dato": "2026-12-14",
+   "start": "00:00",
+   "slut": "23:59",
+   "titel": "Juleugler",
+   "sted": "Haslev Bibliotek & Borgerservice",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Faxe-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "faxe",
+   "dato": "2026-12-15",
+   "start": "10:00",
+   "slut": "10:30",
+   "titel": "Spillenissen: Børnejuleteater (3-7 år)",
+   "sted": "Haslev Bibliotek & Borgerservice",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Faxe-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "faxe",
+   "dato": "2026-12-15",
+   "start": "17:15",
+   "slut": "18:30",
+   "titel": "HATHA YOGA",
+   "sted": "HJERTERUMMET YOGA",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Faxe-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "faxe",
+   "dato": "2026-12-15",
+   "start": "17:15",
+   "slut": "18:30",
+   "titel": "Hatha Yoga - hver tirsdag",
+   "sted": "HJERTERUMMET YOGA",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Faxe-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "faxe",
+   "dato": "2026-12-15",
+   "start": "18:30",
+   "slut": "21:00",
+   "titel": "Spilcafé",
+   "sted": "Haslev Bibliotek & Borgerservice",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Faxe-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "faxe",
+   "dato": "2026-12-15",
+   "start": "19:15",
+   "slut": "20:30",
+   "titel": "Yoga mod stress - hver tirsdag",
+   "sted": "HJERTERUMMET YOGA",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Faxe-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "faxe",
+   "dato": "2026-12-16",
+   "start": "15:00",
    "slut": "17:00",
-   "titel": "Udstilling: Alma Project",
-   "sted": "Heartspace Møn",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
+   "titel": "Åbent Makerspace - mest for børn",
+   "sted": "Haslev Bibliotek & Borgerservice",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=61&Area=Faxe-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
-   "start": "19:30",
-   "slut": "",
-   "titel": "Operakino 26/27 - ROSENKAVALEN fra Zürich operaen",
-   "sted": "Kulturhus Bernhard",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
+   "kommune": "faxe",
+   "dato": "2026-12-16",
+   "start": "18:30",
+   "slut": "21:00",
+   "titel": "Åbent Makerspace - mest for voksne",
+   "sted": "Haslev Bibliotek & Borgerservice",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=61&Area=Faxe-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
-   "start": "11:00",
-   "slut": "",
-   "titel": "Jagten på julens magi",
-   "sted": "Kulturhus Bernhard",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "vordingborg",
-   "dato": "2026-12-12",
+   "kommune": "faxe",
+   "dato": "2026-12-16",
    "start": "19:00",
-   "slut": "",
-   "titel": "Focker In-Law",
-   "sted": "Bio Møn",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
+   "slut": "20:00",
+   "titel": "Julekoncert i Hylleholt kirke",
+   "sted": "Hylleholt Kirke",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=61&Area=Faxe-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2429,7 +2106,7 @@
    "slut": "",
    "titel": "Club Klondyke Christmas Road Show",
    "sted": "H.C. Olsens Pakhus",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2441,7 +2118,7 @@
    "slut": "16:00",
    "titel": "Udstilling: Alma Project",
    "sted": "Heartspace Møn",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2453,7 +2130,7 @@
    "slut": "16:00",
    "titel": "Håndbold - hjemmestævne",
    "sted": "Moena Mønshallerne",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2465,7 +2142,7 @@
    "slut": "17:30",
    "titel": "Lydhealing med bl.a. Handpan",
    "sted": "Nystedet",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2477,7 +2154,7 @@
    "slut": "18:00",
    "titel": "Fortællecafé - Tones & Tales om julestemningen",
    "sted": "Pavillon K",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2489,7 +2166,7 @@
    "slut": "",
    "titel": "Rejsen til Piemonte",
    "sted": "Kulturhus Bernhard",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2501,7 +2178,7 @@
    "slut": "",
    "titel": "Focker In-Law",
    "sted": "Bio Møn",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2513,7 +2190,7 @@
    "slut": "16:00",
    "titel": "Julemarkedet",
    "sted": "Fauergaard",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2525,7 +2202,7 @@
    "slut": "",
    "titel": "Steffen Brandt Julekoncert",
    "sted": "Fanefjord Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2537,7 +2214,7 @@
    "slut": "11:00",
    "titel": "Højtlæsning for voksne",
    "sted": "Lundby Bibliotek",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2549,7 +2226,7 @@
    "slut": "12:00",
    "titel": "Bronzealder og Petersgaards historie",
    "sted": "P-plads ved Balle havn",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2561,7 +2238,7 @@
    "slut": "16:00",
    "titel": "Upcyclingscafé",
    "sted": "Vordingborg Bibliotekerne",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2573,7 +2250,7 @@
    "slut": "",
    "titel": "Sang aften",
    "sted": "Stensby Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2585,7 +2262,7 @@
    "slut": "",
    "titel": "Gule breve",
    "sted": "Kulturhus Bernhard",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2597,18 +2274,54 @@
    "slut": "",
    "titel": "Den sidste cykeltur",
    "sted": "Bio Møn",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=Vordingborg-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Vordingborg-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
+   "dato": "2026-12-13",
+   "start": "09:00",
+   "slut": "",
+   "titel": "Søn.",
+   "sted": "Tårnborg Kirke",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "slagelse",
+   "dato": "2026-12-13",
+   "start": "09:00",
+   "slut": "10:00",
+   "titel": "Søn.",
+   "sted": "Sønderup Kirke",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "slagelse",
+   "dato": "2026-12-13",
+   "start": "09:00",
+   "slut": "10:00",
+   "titel": "Søn.",
+   "sted": "Kirkerup Kirke",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "slagelse",
+   "dato": "2026-12-13",
    "start": "10:00",
-   "slut": "13:00",
-   "titel": "Juleridt med Belgierne fra Skelmosegaard",
-   "sted": "Slagelse Hallen",
+   "slut": "",
+   "titel": "Søn.",
+   "sted": "Sct. Mikkels Kirke",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
@@ -2616,11 +2329,11 @@
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
+   "dato": "2026-12-13",
    "start": "10:00",
-   "slut": "14:00",
-   "titel": "Julekageværksted",
-   "sted": "Nytorv i Slagelse",
+   "slut": "",
+   "titel": "Søn.",
+   "sted": "Agersø Kirke",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
@@ -2628,11 +2341,35 @@
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
+   "dato": "2026-12-13",
+   "start": "10:00",
+   "slut": "",
+   "titel": "Søn.",
+   "sted": "Antvorskov Kirke",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "slagelse",
+   "dato": "2026-12-13",
+   "start": "10:00",
+   "slut": "",
+   "titel": "Søn.",
+   "sted": "Nørrevangskirken",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "slagelse",
+   "dato": "2026-12-13",
    "start": "10:30",
-   "slut": "11:05",
-   "titel": "Børneteater: Det bimler og bamler",
-   "sted": "Slagelse Bibliotek & Borgerservice",
+   "slut": "",
+   "titel": "Søn.",
+   "sted": "Sankt Povls Kirke",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
@@ -2640,23 +2377,11 @@
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
+   "dato": "2026-12-13",
    "start": "10:30",
-   "slut": "14:00",
-   "titel": "Bliv hemmelig agent",
-   "sted": "Slagelse Museum - del af Museum Vestsjælland",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-12",
-   "start": "11:00",
    "slut": "",
-   "titel": "Flødebollekursus hos Frellsen Chokolade",
-   "sted": "Frellsen Slagelse",
+   "titel": "Søn.",
+   "sted": "Sorterup Kirke",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
@@ -2664,11 +2389,11 @@
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
-   "start": "13:30",
+   "dato": "2026-12-13",
+   "start": "",
    "slut": "",
-   "titel": "Flødebollekursus hos Frellsen Chokolade",
-   "sted": "Frellsen Slagelse",
+   "titel": "I Hejninge kirke - 3. i advent.",
+   "sted": "",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
@@ -2676,11 +2401,11 @@
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
-   "start": "12:00",
-   "slut": "17:00",
-   "titel": "Julemarked på Skovvej",
-   "sted": "Skovvej Skælskør",
+   "dato": "2026-12-13",
+   "start": "10:30",
+   "slut": "11:30",
+   "titel": "Søn.",
+   "sted": "Hejninge Kirke",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
@@ -2688,11 +2413,11 @@
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
-   "start": "14:00",
-   "slut": "15:00",
-   "titel": "Omvisning: Kunst og æbleskiver",
-   "sted": "Kunsthal Kongegaarden",
+   "dato": "2026-12-13",
+   "start": "10:30",
+   "slut": "11:30",
+   "titel": "Søn.",
+   "sted": "Gimlinge Kirke",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
@@ -2700,11 +2425,11 @@
   },
   {
    "kommune": "slagelse",
-   "dato": "2026-12-12",
-   "start": "15:00",
-   "slut": "",
-   "titel": "Snedronningen",
-   "sted": "Krabasken - Amatørteater",
+   "dato": "2026-12-13",
+   "start": "10:30",
+   "slut": "11:30",
+   "titel": "Søn.",
+   "sted": "Holsteinborg Kirke",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
@@ -2717,7 +2442,7 @@
    "slut": "",
    "titel": "Flødebollekursus hos Frellsen Chokolade",
    "sted": "Frellsen Slagelse",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2729,7 +2454,7 @@
    "slut": "",
    "titel": "Flødebollekursus hos Frellsen Chokolade",
    "sted": "Frellsen Slagelse",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2741,7 +2466,7 @@
    "slut": "",
    "titel": "Benjamin Koppel Jazz Galla Christmas",
    "sted": "Korsør Kulturhus",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2753,7 +2478,7 @@
    "slut": "19:00",
    "titel": "Händel: Messias I + II",
    "sted": "Sct. Mikkels Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2765,7 +2490,7 @@
    "slut": "",
    "titel": "Hyggeklub",
    "sted": "Nørrevangskirken",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=73&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2777,7 +2502,7 @@
    "slut": "",
    "titel": "Husker du, så spiller jeg - demensvenlig fællessang",
    "sted": "Sogneladen",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=73&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2789,7 +2514,7 @@
    "slut": "",
    "titel": "Koret øver i Sogneladen",
    "sted": "Sogneladen",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=73&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2801,7 +2526,7 @@
    "slut": "20:30",
    "titel": "Julekoncert",
    "sted": "Vemmelev Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=73&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2813,7 +2538,7 @@
    "slut": "",
    "titel": "Årets sidste StrikkeCafé",
    "sted": "Salonen4xk",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=97&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=61&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2825,7 +2550,7 @@
    "slut": "",
    "titel": "Comedy på Baderen - december 2026",
    "sted": "Slagelse",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=97&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=73&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2837,7 +2562,7 @@
    "slut": "19:30",
    "titel": "Biblioteksklubbens julekulturtur 2026",
    "sted": "Skælskør Bibliotek & Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2849,7 +2574,7 @@
    "slut": "20:00",
    "titel": "Amerikansk Fodbold for alle niveauer (16+ årige)",
    "sted": "Nordhallen",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=121&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2861,7 +2586,7 @@
    "slut": "",
    "titel": "Voksenkor",
    "sted": "Nørrevangskirken",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=121&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2873,7 +2598,7 @@
    "slut": "21:00",
    "titel": "Klarsynsaften slagelse bibliotek v /marianne larsen",
    "sted": "Slagelse bibliotek store sal",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=121&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=Slagelse-storkommune&",
    "udsolgt": true,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2885,7 +2610,7 @@
    "slut": "",
    "titel": "Engelsk jul med Chorus Soranus & Selandia Brass",
    "sted": "Sct. Mikkels Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=121&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2897,7 +2622,7 @@
    "slut": "11:45",
    "titel": "Det Store Juleoptog",
    "sted": "Nytorv i Slagelse",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=133&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2909,7 +2634,7 @@
    "slut": "",
    "titel": "Julekoncert",
    "sted": "Sankt Povls Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=133&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2921,7 +2646,7 @@
    "slut": "19:00",
    "titel": "Amerikansk Fodbold for alle niveauer (7-16 årige)",
    "sted": "U.V. Hallen",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=133&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2933,7 +2658,7 @@
    "slut": "19:30",
    "titel": "Mestermøde // engelsk stjernetenor og dansk akkordeonstjerne",
    "sted": "Kunsthal Kongegaarden",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=133&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2945,7 +2670,7 @@
    "slut": "",
    "titel": "Musik Quiz",
    "sted": "The Upper Hill",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2957,7 +2682,7 @@
    "slut": "17:30",
    "titel": "Filmklub DOK",
    "sted": "Slagelse Bibliotek & Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=109&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2969,7 +2694,7 @@
    "slut": "",
    "titel": "Julesweater Fredag",
    "sted": "VestsjællandsCentret",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=169&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2981,7 +2706,7 @@
    "slut": "23:59",
    "titel": "Bogstavsjagt i børnebiblioteket",
    "sted": "Slagelse Bibliotek & Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=169&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -2993,7 +2718,7 @@
    "slut": "",
    "titel": "Flødebollekursus hos Frellsen Chokolade",
    "sted": "Frellsen Slagelse",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=169&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3005,7 +2730,7 @@
    "slut": "",
    "titel": "Flødebollekursus hos Frellsen Chokolade",
    "sted": "Frellsen Slagelse",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=169&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3017,7 +2742,7 @@
    "slut": "",
    "titel": "Lunch og julehygge",
    "sted": "Salonen4xk",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=169&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=145&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3029,163 +2754,7 @@
    "slut": "",
    "titel": "Børste JuleShow // Slagelse Teater",
    "sted": "Slagelse Teater",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=193&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:00",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Antvorskov Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:00",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Nørrevangskirken",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:00",
-   "slut": "11:00",
-   "titel": "Søn.",
-   "sted": "Halskov Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:00",
-   "slut": "11:00",
-   "titel": "Søn.",
-   "sted": "Sludstrup Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:30",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Tårnborg Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:30",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Sankt Povls Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:30",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Sønder Bjerge Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:30",
-   "slut": "",
-   "titel": "Søn.",
-   "sted": "Fårdrup Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-13",
-   "start": "",
-   "slut": "",
-   "titel": "I Stillinge kirke - 4. i advent.",
-   "sted": "",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:30",
-   "slut": "11:30",
-   "titel": "Søn.",
-   "sted": "Stillinge kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:30",
-   "slut": "11:30",
-   "titel": "Søn.",
-   "sted": "Gudum Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:30",
-   "slut": "11:30",
-   "titel": "Søn.",
-   "sted": "Hemmeshøj Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "slagelse",
-   "dato": "2026-12-20",
-   "start": "10:30",
-   "slut": "12:00",
-   "titel": "Søn.",
-   "sted": "Hyllested Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=205&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=169&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3197,7 +2766,7 @@
    "slut": "",
    "titel": "Flødebollekursus hos Frellsen Chokolade",
    "sted": "Frellsen Slagelse",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=217&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=181&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3209,7 +2778,7 @@
    "slut": "",
    "titel": "Flødebollekursus hos Frellsen Chokolade",
    "sted": "Frellsen Slagelse",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=217&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=181&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3221,19 +2790,19 @@
    "slut": "23:59",
    "titel": "DecemberKrea: Julerier",
    "sted": "Slagelse Bibliotek & Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=253&Area=Slagelse-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=229&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
   },
   {
-   "kommune": "soroe",
-   "dato": "2026-12-12",
-   "start": "18:00",
-   "slut": "01:00",
-   "titel": "Julefrokost på CoisBar",
-   "sted": "Coisbar - Beer & Wine",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=Sor%C3%B8-storkommune&",
+   "kommune": "slagelse",
+   "dato": "2026-12-23",
+   "start": "18:30",
+   "slut": "20:00",
+   "titel": "Amerikansk Fodbold for alle niveauer (16+ årige)",
+   "sted": "Nordhallen",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=253&Area=Slagelse-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3281,7 +2850,7 @@
    "slut": "11:30",
    "titel": "Tirsdagstræf - God gammeldags julehygge",
    "sted": "Dianalund Bibliotek",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Sor%C3%B8-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Sor%C3%B8-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3293,7 +2862,7 @@
    "slut": "17:30",
    "titel": "Tema-læsekreds: NATUR (nyt forløb)",
    "sted": "Sorø Bykontor",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Sor%C3%B8-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Sor%C3%B8-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3305,7 +2874,7 @@
    "slut": "",
    "titel": "Den levende julekalender",
    "sted": "Tersløse Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Sor%C3%B8-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=13&Area=Sor%C3%B8-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3365,7 +2934,7 @@
    "slut": "21:00",
    "titel": "Bueskydning lær og oplev det at skyde med bue",
    "sted": "Sorø Hallen",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Sor%C3%B8-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Sor%C3%B8-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3377,7 +2946,7 @@
    "slut": "16:00",
    "titel": "It-café",
    "sted": "Sorø Bykontor",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=Sor%C3%B8-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=Sor%C3%B8-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -3437,6 +3006,18 @@
    "slut": "18:30",
    "titel": "Jule Yoga for mænd i Sorø",
    "sted": "Sorø Sundhedscenter",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=61&Area=Sor%C3%B8-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "soroe",
+   "dato": "2026-12-23",
+   "start": "19:00",
+   "slut": "21:00",
+   "titel": "Bueskydning lær og oplev det at skyde med bue",
+   "sted": "Sorø Hallen",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=73&Area=Sor%C3%B8-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
