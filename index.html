@@ -620,7 +620,13 @@ const site=()=>location.protocol==='https:'?location.origin:(CFG.site||'');
 /* ---------- opgavetekster (bygger på opgave/soegning.md) ---------- */
 function kommuneData(){const k=kom();return JSON.stringify({...k,moedekilder:fasteSteder(komId).filter(f=>f.type==='moede'&&!f.skjult).map(f=>({navn:f.navn,url:f.url})),steder:fasteSteder(komId).filter(f=>f.type==='sted'&&!f.skjult).map(f=>({navn:f.navn,url:f.url})),egne_steder:egneSteder().map(s=>({navn:s.navn,url:s.url||''})),ekstra_urler:urlListe(komId).filter(u=>u.aktiv).map(u=>({sted:u.sted,url:u.url,type:u.type||'',note:u.note||'',aendret_siden_sidst:!!u.aendret}))},null,1)}
 /* sidste linje i alle prompter, der kopieres */
-const PROMPT_SLUT='\n\nVis det som alm tekst';
+const PROMPT_SLUT=`
+
+SVARFORMAT – BEGGE DELE SKAL MED
+1. Almindelig tekst (ikke kodeblok): resultatet læseligt – fx den færdige spalte med dagsoverskrifter – og afsnittet MANGLER KRYDSTJEK med grund og link.
+2. Derefter ÉN kodeblok med JSON (\`\`\`json … \`\`\`) i det format, der er beskrevet ovenfor, så det kan sættes ind i appen.
+Udelad aldrig JSON-kodeblokken, heller ikke når du viser resultatet som almindelig tekst.
+Vis det som alm tekst`;
 function soegeOpgave(kunUge){
   const k=kom(),d=dageFor(avis),u=ugeFor(avis);
   return`${kunUge?'LILLE SØGEOPGAVE – kun de næste syv dage (trin U og møderne i 1b)':'SØGEOPGAVE'} – "Tid & Sted", ${k.navn} Kommune (kommune-id: ${k.id})
@@ -662,9 +668,9 @@ function claudeManuelt(prompt){
 }
 $('cdOk').onclick=()=>{$('claudeDlg').classList.remove('vis');if(cdResolve){cdResolve($('cdSvar').value);cdResolve=null}};
 $('cdLuk').onclick=()=>{$('claudeDlg').classList.remove('vis');if(cdResolve){cdResolve(null);cdResolve=null}};
-function parseJson(t){if(!t)return null;const m=String(t).match(/```(?:json)?\s*([\s\S]*?)```/);const s=(m?m[1]:String(t)).trim();try{return JSON.parse(s)}catch{const i=s.indexOf('{'),j=s.lastIndexOf('}');if(i>=0&&j>i){try{return JSON.parse(s.slice(i,j+1))}catch{}}return null}}
+function parseJson(t){if(!t)return null;const m=String(t).match(/```json\s*([\s\S]*?)```/i)||String(t).match(/```\s*([\s\S]*?)```/);const s=(m?m[1]:String(t)).trim();try{return JSON.parse(s)}catch{const i=s.indexOf('{'),j=s.lastIndexOf('}');if(i>=0&&j>i){try{return JSON.parse(s.slice(i,j+1))}catch{}}return null}}
 const spoergClaude=prompt=>claudeManuelt(prompt);
-const SKEMA='Returnér KUN gyldig JSON: {"arrangementer":[{"dato":"YYYY-MM-DD","start":"HH:MM" eller "","slut":"HH:MM" eller "","titel":"…","sted":"…","udsolgt":false,"usikker":false}]}';
+const SKEMA='JSON-kodeblokken skal have dette format: {"arrangementer":[{"dato":"YYYY-MM-DD","start":"HH:MM" eller "","slut":"HH:MM" eller "","titel":"…","sted":"…","udsolgt":false,"usikker":false}]}';
 async function udtraek(tekst,dates,ekstra){
   const k=kom();
   const p=`Du hjælper med avisspalten "Tid & Sted" i et dansk dagblad. Skriv på dansk.
