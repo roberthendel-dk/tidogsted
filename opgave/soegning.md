@@ -22,6 +22,7 @@ Er avisen allerede angivet over denne tekst, så brug den.
 - Aflyste arrangementer udelades helt – også fra noten.
 - Almindelige gudstjenester og almindelige biografforestillinger tages ikke med.
 - Gæt aldrig et tidspunkt. Mangler tiden, så `"start": ""` og `"krydstjekket": false`.
+- Varer arrangementet hele dagen (fx en udstilling, et marked uden fast tid), så `"start": ""`, `"heldag": true` – i spalten skrives linjen som "Hele dagen – Titel, Sted".
 - Titlen skal sige, hvem der optræder eller holder oplægget – aldrig "Koncert" eller "Foredrag" alene.
 - Ingen priser, beskrivelser eller links i spalten.
 - [UDSOLGT] ved udsolgt. [TJEK] ved ikke-bekræftet eller manglende tid.

@@ -56,6 +56,7 @@ button.red{background:var(--red);border-color:var(--red);color:#fff}
 button.sm{min-height:36px;padding:4px 10px;font-size:14px}
 button:disabled{opacity:.4;cursor:default}
 .notefold>summary{cursor:pointer}
+label.heldag{display:flex!important;flex-direction:row!important;align-items:center;gap:6px;color:var(--ink)!important;font-size:14px!important}label.heldag input{width:18px;height:18px;min-height:0}
 .tag.dub{background:#b36b00;color:#fff}
 .ugekilder{grid-column:1/-1;margin-top:6px;font-size:13px}.ugekilder a{font-weight:650}
 .ugeret{display:grid;gap:6px;width:100%}.ugeret label{display:grid;gap:2px;font-size:12px;color:var(--mut)}.ugeret input{font-size:14px;padding:6px 8px;min-height:36px}
@@ -475,7 +476,7 @@ function norm(e,src){
   const ok=src==='fund'||src==='uge'?ja(e.krydstjekket):src==='moede'?(e.af==='søgning'?ja(e.krydstjekket):true):src==='raa'?!e.usikker:false;
   const sted=String(e.sted||'').trim();let titel=String(e.titel||'').split(/\s+[·|]\s+/)[0].trim();
   if(sted){const i=titel.toLowerCase().lastIndexOf(' på '+sted.toLowerCase());if(i>0&&i+4+sted.length===titel.length)titel=titel.slice(0,i).trim()}
-  return{dato:String(e.dato||''),start:normTid(e.start),slut:normTid(e.slut),titel,sted,kilde:String(e.kilde||e.url||(src==='kn'?'KultuNaut':'')),kilde2:String(e.kilde2||''),mangler:String(e.mangler_krydstjek||''),udsolgt:!!e.udsolgt,aflyst:!!e.aflyst,ok,src};
+  return{dato:String(e.dato||''),start:normTid(e.start),slut:normTid(e.slut),titel,sted,kilde:String(e.kilde||e.url||(src==='kn'?'KultuNaut':'')),heldag:!!e.heldag||/hele\s*dagen/i.test(String(e.start||'')+' '+String(e.tid||'')),kilde2:String(e.kilde2||''),mangler:String(e.mangler_krydstjek||''),udsolgt:!!e.udsolgt,aflyst:!!e.aflyst,ok,src};
 }
 function parseSpalte(txt,dates){
   const out=[];let dato=dates[0];
@@ -522,12 +523,13 @@ function saml(dates,fd,fundSrc){
   for(const e of out){const v=new Set(e.kilder.map(vaert));e.vaerter=[...v];e.krydskilder=v.size>=2?[...v]:null;if(e.krydskilder)e.ok=true;e.links=[...new Set(e.kilder.flatMap(x=>[kildeLink(x),/^https?:/i.test(x.kilde2||'')?x.kilde2:'']).filter(Boolean))];if(!e.mangler){const m=e.kilder.find(x=>x.mangler);if(m)e.mangler=m.mangler}delete e.kilder;
     e.tid=komId+'_'+hash(noegle(e));const t=S.tjek[e.tid];e.t=t||null;e.fjernet=false;
     e.autoOk=!!e.ok;
-    if(t){if(t.status==='fjernet')e.fjernet=true;else if(t.status==='afvist')e.ok=false;else{if(t.status==='rettet'){if('start'in t)e.start=normTid(t.start);if('slut'in t)e.slut=normTid(t.slut);if(t.sted)e.sted=t.sted;if(t.kilde)e.kilde=t.kilde;if(t.titel)e.titel=t.titel}e.ok=true}}}
+    if(t){if(t.status==='fjernet')e.fjernet=true;else if(t.status==='afvist')e.ok=false;else{if(t.status==='rettet'){if('heldag'in t)e.heldag=!!t.heldag;if('start'in t)e.start=normTid(t.start);if('slut'in t)e.slut=normTid(t.slut);if(t.sted)e.sted=t.sted;if(t.kilde)e.kilde=t.kilde;if(t.titel)e.titel=t.titel}e.ok=true}}}
   /* MULIG DUBLET: samme dag og sted, lignende titel, forskellig tid – og fra kilder, der ikke selv har begge tider */
   for(const a of out){if(a.fjernet||!a.start)continue;for(const b of out){if(b===a||b.fjernet||!b.start||b.dato!==a.dato||b.start===a.start)continue;
     if(!ligner(a.titel,b.titel)||!sammeSted(a.sted,b.sted))continue;if(a.vaerter.some(h=>b.vaerter.includes(h)))continue;
     a.dublet=(a.dublet?a.dublet+'; ':'')+'kl. '+ft(b.start)+' – '+b.titel+(b.sted?', '+b.sted:'')}}
-  return out.sort((a,b)=>a.dato.localeCompare(b.dato)||(a.start||'99').localeCompare(b.start||'99')||a.titel.localeCompare(b.titel,'da'));
+  const sk=e=>e.start||(e.heldag?'00':'99');
+  return out.sort((a,b)=>a.dato.localeCompare(b.dato)||sk(a).localeCompare(sk(b))||a.titel.localeCompare(b.titel,'da'));
 }
 const avisEvents=()=>saml(dageFor(avis),L().brugFund?fundDoc(fundId()):null,'fund');
 const ugeEvents=()=>saml(ugeFor(avis),fundDoc(ugeId()),'uge');
@@ -547,21 +549,23 @@ function samlGange(list){
   return ud;
 }
 function tidFor(e){
+  if(e.heldag&&!e.start)return'Hele dagen';
   if(!e.start)return'[TJEK]';
   if(!e.gange)return ft(e.start)+(e.slut?'–'+ft(e.slut):'');
   const t=e.gange.map(g=>ft(g.start));
   return t.length<=4?t.slice(0,-1).join(', ')+' og '+t[t.length-1]:ft(e.start)+'–'+ft(e.slut)+' (flere gange)';
 }
 function linje(e){
-  const tid='kl. '+tidFor(e);
+  const tid=e.heldag&&!e.start?'Hele dagen':'kl. '+tidFor(e);
   let l=tid+' – '+e.titel+(e.sted?', '+e.sted:'');
   if(e.udsolgt)l+=' [UDSOLGT]';
-  if(e.start&&!e.ok)l+=' [TJEK]';
+  if((e.start||e.heldag)&&!e.ok)l+=' [TJEK]';
   return l;
 }
 function bygTekst(){const ev=klarTilSpalte();return dageFor(avis).map(d=>[overskrift(d),...ev.filter(e=>e.dato===d).map(linje)].join('\n')).join('\n\n')}
 /* verificerede arrangementer (OK eller krydskilder), som spalten skal have */
-const klarTilSpalte=()=>samlGange(avisEvents().filter(e=>!e.fjernet&&e.ok&&e.start));
+const harTid=e=>!!(e.start||e.heldag);
+const klarTilSpalte=()=>samlGange(avisEvents().filter(e=>!e.fjernet&&e.ok&&harTid(e)));
 /* Er spalten rettet i hånden, sættes nye verificerede arrangementer automatisk ind under den rigtige dag.
    Linjer, du selv har slettet, kommer ikke igen (kendte = de arrangementer, spalten allerede har set). */
 function flet(l){
@@ -587,7 +591,7 @@ function formatTjek(txt){
     if(heads.includes(l)){cur=l;dagTael[l]=0;return}
     if(/^(mandag|tirsdag|onsdag|torsdag|fredag|lørdag|søndag) den/i.test(l)){res.push(['fejl',nr+'dagsoverskriften passer ikke til avisens datoer: "'+l+'"']);return}
     n++;if(cur)dagTael[cur]++;
-    if(!/^kl\. /.test(l))res.push(['fejl',nr+'starter ikke med "kl. "']);
+    if(!/^(kl\. |Hele dagen – )/.test(l))res.push(['fejl',nr+'starter ikke med "kl. " eller "Hele dagen"']);
     if(/\d-\d/.test(l)||/ - /.test(l))res.push(['fejl',nr+'bindestreg i stedet for tankestreg (–)']);
     if(/­/.test(l)||/\p{L}- \p{Ll}/u.test(l.replace(/\p{L}- (og|eller|samt|til)\b/gu,'')))res.push(['fejl',nr+'orddeling i teksten']);
     if(/kl\. \[TJEK\]/.test(l))res.push(['adv',nr+'mangler tidspunkt']);
@@ -779,7 +783,7 @@ function renderMoeder(){
 }
 function renderSpalte(){
   const l=L(),txt=spalteTekst();
-  const venter=avisEvents().filter(e=>!e.fjernet&&(!e.ok||!e.start)).length;
+  const venter=avisEvents().filter(e=>!e.fjernet&&(!e.ok||!harTid(e))).length;
   $('manuel').innerHTML=(venter&&!l.manuel?`<div class="manuel"><span>${venter} arrangementer venter på verificering og er ikke med i spalten. Tryk OK i "Data til verificering", når du har tjekket dem – eller "Verificér alle med Claude".</span></div>`:'')+(l.manuel?`<div class="manuel"><span>Spalten er redigeret i hånden. Nye verificerede arrangementer sættes automatisk ind; rettelser af tid og sted kommer først med, når du bygger den igen.</span><button class="sm" id="bygIgen">Byg spalten igen</button></div>`:'');
   const ta=$('spalteTekst');if(document.activeElement!==ta)ta.value=txt;
   ta.hidden=!redigerer;$('spalteVis').hidden=redigerer;$('rediger').textContent=redigerer?'Vis spalten':'Redigér teksten';
@@ -829,8 +833,8 @@ function renderVerif(){renderFjernede();
     const k=lk?`<a class="kildelink" href="${esc(lk)}" target="_blank" rel="noopener" title="${esc(lk)}">${esc(kt)} ↗</a>`:esc(e.kilde||'–');
     const st=e.fjernet?'Fjernet':e.t?(e.t.status==='ok'?'OK':'Rettet')+(e.t.af==='claude'?' af Claude':''):'';
     const ids=(e.tids||[e.tid]).join(',');
-    const row=`<tr class="${e.fjernet?'fjern':''}${valgt.has(ids)?' valgt':''}"><td class="vk"><input type="checkbox" class="vaelg" data-ids="${esc(ids)}" data-dato="${e.dato}"${valgt.has(ids)?' checked':''} aria-label="Vælg ${esc(e.titel)}"></td><td>${esc(kort(e.dato))}</td><td class="t"${e.gange?' style="white-space:normal"':''}>${e.start?esc(tidFor(e)):'<span class="nej">[TJEK]</span>'}${e.gange&&e.gange.length>4?'<br><span class="mut" style="font-weight:400">'+esc(e.gange.map(g=>ft(g.start)).join(', '))+'</span>':''}</td><td>${esc(e.titel)} <span class="src">${srcNavn(e.src)}</span>${e.udsolgt?' <span class="tag uds">UDSOLGT</span>':''}${e.dublet?' <span class="tag dub" title="Ligner: '+esc(e.dublet)+'">MULIG DUBLET</span>':''}${e.dublet?'<br><span class="mut" style="font-size:12px">Ligner '+esc(e.dublet)+'</span>':''}</td><td>${esc(e.sted)}</td><td>${k}</td><td>${e.ok?'<span class="ja">ja</span>'+(e.krydskilder&&!e.t?'<br><span class="mut">krydskilder: '+esc(e.krydskilder.join(', '))+'</span>':''):'<span class="nej">nej</span>'+(e.mangler?'<br><span class="mut">'+esc(e.mangler)+'</span>':'')}${st?' · '+esc(st):''}${e.t&&e.t.note?'<br><span class="mut">'+esc(e.t.note)+'</span>':''}</td><td><div class="handl">${knapper(e)}</div></td></tr>`;
-    const ret=retter===e.tid?`<tr><td colspan="8"><div class="retform"><label style="grid-column:1/-1">Titel<input id="rTitel" value="${esc(e.titel)}"></label>${e.gange?`<label style="grid-column:1/-1">Starttider (adskilt med komma)<input id="rTider" value="${esc(e.gange.map(g=>ft(g.start)).join(', '))}"></label>`:`<label>Tid<input id="rStart" type="time" value="${esc(e.start)}"></label><label>Slut<input id="rSlut" type="time" value="${esc(e.slut)}"></label>`}<label>Sted<input id="rSted" value="${esc(e.sted)}"></label><label>Kilde<input id="rKilde" value="${esc(e.kilde)}"></label><div class="knap"><button class="sm pri" data-gemret="${e.tid}">Gem og verificér</button><button class="sm red" data-fjernev="${e.tid}">Fjern fra spalten</button><button class="sm" data-annuller="1">Annullér</button></div></div></td></tr>`:'';
+    const row=`<tr class="${e.fjernet?'fjern':''}${valgt.has(ids)?' valgt':''}"><td class="vk"><input type="checkbox" class="vaelg" data-ids="${esc(ids)}" data-dato="${e.dato}"${valgt.has(ids)?' checked':''} aria-label="Vælg ${esc(e.titel)}"></td><td>${esc(kort(e.dato))}</td><td class="t"${e.gange?' style="white-space:normal"':''}>${harTid(e)?esc(tidFor(e)):'<span class="nej">[TJEK]</span>'}${e.gange&&e.gange.length>4?'<br><span class="mut" style="font-weight:400">'+esc(e.gange.map(g=>ft(g.start)).join(', '))+'</span>':''}</td><td>${esc(e.titel)} <span class="src">${srcNavn(e.src)}</span>${e.udsolgt?' <span class="tag uds">UDSOLGT</span>':''}${e.dublet?' <span class="tag dub" title="Ligner: '+esc(e.dublet)+'">MULIG DUBLET</span>':''}${e.dublet?'<br><span class="mut" style="font-size:12px">Ligner '+esc(e.dublet)+'</span>':''}</td><td>${esc(e.sted)}</td><td>${k}</td><td>${e.ok?'<span class="ja">ja</span>'+(e.krydskilder&&!e.t?'<br><span class="mut">krydskilder: '+esc(e.krydskilder.join(', '))+'</span>':''):'<span class="nej">nej</span>'+(e.mangler?'<br><span class="mut">'+esc(e.mangler)+'</span>':'')}${st?' · '+esc(st):''}${e.t&&e.t.note?'<br><span class="mut">'+esc(e.t.note)+'</span>':''}</td><td><div class="handl">${knapper(e)}</div></td></tr>`;
+    const ret=retter===e.tid?`<tr><td colspan="8"><div class="retform"><label style="grid-column:1/-1">Titel<input id="rTitel" value="${esc(e.titel)}"></label>${e.gange?`<label style="grid-column:1/-1">Starttider (adskilt med komma)<input id="rTider" value="${esc(e.gange.map(g=>ft(g.start)).join(', '))}"></label>`:`<label>Tid<input id="rStart" type="time" value="${esc(e.start)}"></label><label>Slut<input id="rSlut" type="time" value="${esc(e.slut)}"></label><label class="heldag"><input id="rHeldag" type="checkbox"${e.heldag&&!e.start?' checked':''}> Hele dagen</label>`}<label>Sted<input id="rSted" value="${esc(e.sted)}"></label><label>Kilde<input id="rKilde" value="${esc(e.kilde)}"></label><div class="knap"><button class="sm pri" data-gemret="${e.tid}">Gem og verificér</button><button class="sm red" data-fjernev="${e.tid}">Fjern fra spalten</button><button class="sm" data-annuller="1">Annullér</button></div></div></td></tr>`:'';
     return hoved+row+ret}).join('');
   const findes=new Set([...tb.querySelectorAll('.vaelg')].map(c=>c.dataset.ids));for(const x of[...valgt])if(!findes.has(x))valgt.delete(x);visMasse();
 }
@@ -839,9 +843,9 @@ function renderUge(){
   $('ugeInfo').textContent=`${kort(u[0])} – ${kort(u[6])}. Ikke til tryk.`+(f&&f.opdateret?' Søgning gemt '+tidTekst(f.opdateret)+'.':' Ingen ugesøgning gemt endnu.');
   $('ugeGrid').innerHTML=u.map(d=>{const x=ev.filter(e=>e.dato===d);return`<div class="ugedag"><h3>${esc(kort(d))}</h3><ul class="liste" style="margin:0">${x.length?x.sort((a,b)=>(a.fjernet-b.fjernet)||(a.start||'99').localeCompare(b.start||'99')).map(e=>{const ids=(e.tids||[e.tid]).join(','),aaben=aabenUge===ids;
   const retk=`<button class="sm" data-retuge="${ids}">Ret</button>`;
-  const handl=retUge===ids?`<div class="ugeret"><label>Titel<input id="uTitel" value="${esc(e.titel)}"></label>${e.gange?`<label>Starttider<input id="uTider" value="${esc(e.gange.map(g=>ft(g.start)).join(', '))}"></label>`:`<label>Start<input id="uStart" type="time" value="${esc(e.start)}"></label><label>Slut<input id="uSlut" type="time" value="${esc(e.slut)}"></label>`}<label>Sted<input id="uSted" value="${esc(e.sted)}"></label><div class="knap" style="margin:0"><button class="sm pri" data-gemuge="${ids}">Gem</button><button class="sm" data-annuller="1">Annullér</button></div></div>`
+  const handl=retUge===ids?`<div class="ugeret"><label>Titel<input id="uTitel" value="${esc(e.titel)}"></label>${e.gange?`<label>Starttider<input id="uTider" value="${esc(e.gange.map(g=>ft(g.start)).join(', '))}"></label>`:`<label>Start<input id="uStart" type="time" value="${esc(e.start)}"></label><label>Slut<input id="uSlut" type="time" value="${esc(e.slut)}"></label><label class="heldag"><input id="uHeldag" type="checkbox"${e.heldag&&!e.start?' checked':''}> Hele dagen</label>`}<label>Sted<input id="uSted" value="${esc(e.sted)}"></label><div class="knap" style="margin:0"><button class="sm pri" data-gemuge="${ids}">Gem</button><button class="sm" data-annuller="1">Annullér</button></div></div>`
     :e.fjernet?`<button class="sm" data-fortryd="${ids}">Fortryd</button>${retk}`:e.ok?`<button class="sm pri" aria-pressed="true" data-okaf="${ids}">OK ✓</button>${retk}<button class="sm" data-fjernalle="${ids}">Fjern</button>`:`<button class="sm" data-ok="${ids}">OK</button>${retk}<button class="sm" data-fjernalle="${ids}">Fjern</button>`;
-  return`<li class="${e.fjernet?'ugefjern':''}${aaben?' aaben':''}" data-aaben="${esc(ids)}" tabindex="0" title="Klik for at godkende eller fjerne"><span class="tid">${esc(tidFor(e))}</span><span class="txt">${esc(e.titel)}${e.sted?'<br><span class="sted">'+esc(e.sted)+'</span>':''}${e.fjernet?' <span class="tag">FJERNET</span>':e.ok?' <span class="tag okt">✓</span>':e.start?' <span class="tag tjek">TJEK</span>':''}${e.udsolgt?' <span class="tag uds">UDSOLGT</span>':''}${e.dublet?' <span class="tag dub" title="Ligner: '+esc(e.dublet)+'">MULIG DUBLET</span>':''}</span>${aaben?`<div class="ugehandl">${handl}</div>${retUge!==ids?kildeLinks(e):''}`:''}</li>`}).join(''):'<li class="mut">Intet fundet endnu</li>'}</ul></div>`}).join('');
+  return`<li class="${e.fjernet?'ugefjern':''}${aaben?' aaben':''}" data-aaben="${esc(ids)}" tabindex="0" title="Klik for at godkende eller fjerne"><span class="tid">${esc(tidFor(e))}</span><span class="txt">${esc(e.titel)}${e.sted?'<br><span class="sted">'+esc(e.sted)+'</span>':''}${e.fjernet?' <span class="tag">FJERNET</span>':e.ok?' <span class="tag okt">✓</span>':harTid(e)?' <span class="tag tjek">TJEK</span>':''}${e.udsolgt?' <span class="tag uds">UDSOLGT</span>':''}${e.dublet?' <span class="tag dub" title="Ligner: '+esc(e.dublet)+'">MULIG DUBLET</span>':''}</span>${aaben?`<div class="ugehandl">${handl}</div>${retUge!==ids?kildeLinks(e):''}`:''}</li>`}).join(''):'<li class="mut">Intet fundet endnu</li>'}</ul></div>`}).join('');
 }
 function render(){if(!CFG.kommuner.length)return;renderHoved();renderStatus();renderAppStatus();renderApi();renderSteder();renderUrler();renderMoeder();renderKildeOverblik();renderUndtag();renderSpalte();renderNote();renderVerif();renderUge();
   const l=L();$('knInfo').textContent=l.kn.length?l.kn.length+' KultuNaut-fund gemt for denne avis.':'';$('raaInfo').textContent=l.raa.length?l.raa.length+' arrangementer fra rå tekst i spalten.':'';
@@ -1203,10 +1207,10 @@ $('ugeGrid').onclick=async ev=>{if(ev.target.closest('.ugeret')&&!ev.target.clos
   if(b.dataset.annuller){retUge='';render();return}
   if(b.dataset.gemuge){const ids=b.dataset.gemuge.split(','),titel=$('uTitel').value.trim(),sted=$('uSted').value.trim();
     const tider=$('uTider')?$('uTider').value.split(/[,;]|\bog\b/).map(x=>normTid(x.trim())).filter(Boolean):null;
-    const start=$('uStart')?$('uStart').value:'',slut=$('uSlut')?$('uSlut').value:'';retUge='';aabenUge='';
+    const hd=$('uHeldag')?$('uHeldag').checked:false,start=hd?'':($('uStart')?$('uStart').value:''),slut=hd?'':($('uSlut')?$('uSlut').value:'');retUge='';aabenUge='';
     await skriv(async()=>{for(let i=0;i<ids.length;i++){const x=find(ids[i]);if(!x)continue;
       if(tider&&i>=tider.length){await store.put('tjek',x.tid,tjekDoc(x,{status:'fjernet'}));continue}
-      await store.put('tjek',x.tid,tjekDoc(x,{status:'rettet',titel,sted,kilde:x.kilde||'',start:tider?tider[i]:start,slut:tider?'':slut}))}},'Rettet og godkendt');return}
+      await store.put('tjek',x.tid,tjekDoc(x,{status:'rettet',titel,sted,kilde:x.kilde||'',heldag:tider?false:hd,start:tider?tider[i]:start,slut:tider?'':slut}))}},'Rettet og godkendt');return}
   const ds=b.dataset,ids=(ds.ok||ds.okaf||ds.fjernalle||ds.fortryd||'').split(',').filter(Boolean);if(!ids.length)return;aabenUge='';retUge='';
   if(ds.ok)await skriv(async()=>{for(const id of ids){const e=find(id);if(e)await store.put('tjek',e.tid,tjekDoc(e,{status:'ok'}))}},'Godkendt');
   else if(ds.okaf)await skriv(async()=>{for(const id of ids){const e=find(id);if(!e)continue;if(e.autoOk)await store.put('tjek',e.tid,tjekDoc(e,{status:'afvist'}));else if(S.tjek[e.tid])await store.del('tjek',e.tid)}},'Ikke længere godkendt');
@@ -1228,7 +1232,7 @@ $('verTabel').onclick=async ev=>{const b=ev.target.closest('button');if(!b)retur
       await skriv(async()=>{for(let i=0;i<ids.length;i++){const x=find(ids[i]);if(!x)continue;
         if(i<tider.length)await store.put('tjek',x.tid,tjekDoc(x,{status:'rettet',start:tider[i],slut:'',sted,kilde,titel}));
         else await store.put('tjek',x.tid,tjekDoc(x,{status:'fjernet'}))}},'Rettet og verificeret');return}
-    const x={status:'rettet',start:$('rStart').value,slut:$('rSlut').value,sted:$('rSted').value.trim(),kilde:$('rKilde').value.trim(),titel:$('rTitel').value.trim()};retter=null;await skriv(()=>store.put('tjek',e.tid,tjekDoc(e,x)),'Rettet og verificeret')}
+    const hd=$('rHeldag').checked;const x={status:'rettet',heldag:hd,start:hd?'':$('rStart').value,slut:hd?'':$('rSlut').value,sted:$('rSted').value.trim(),kilde:$('rKilde').value.trim(),titel:$('rTitel').value.trim()};retter=null;await skriv(()=>store.put('tjek',e.tid,tjekDoc(e,x)),'Rettet og verificeret')}
   else if(ds.fjernev){const e=find(ds.fjernev);retter=null;if(e)await skriv(()=>store.put('tjek',e.tid,tjekDoc(e,{status:'fjernet'})),'Fjernet fra spalten')}
   else if(ds.fortryd){const ids=ds.fortryd.split(',');await skriv(async()=>{for(const id of ids)await store.del('tjek',id)},'Fortrudt')}
 };
