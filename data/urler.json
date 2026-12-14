@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-14T04:19:31.715Z",
+ "opdateret": "2026-12-14T18:07:36.546Z",
  "fra": "2026-12-14",
  "til": "2026-12-24",
  "urler": [
@@ -20,7 +20,7 @@
    "aendret": false,
    "sidstAendret": "2026-11-30T03:41:29.279Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:45.800Z"
+   "tjekket": "2026-12-14T18:06:22.328Z"
   },
   {
    "id": "faxe_tm5hjg",
@@ -39,7 +39,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:45.800Z"
+   "tjekket": "2026-12-14T18:06:22.328Z"
   },
   {
    "id": "faxe_13m70kf",
@@ -58,7 +58,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:45.800Z"
+   "tjekket": "2026-12-14T18:06:22.328Z"
   },
   {
    "id": "naestved_1xiolqt",
@@ -77,7 +77,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:45.800Z"
+   "tjekket": "2026-12-14T18:06:22.328Z"
   },
   {
    "id": "naestved_18ui9ws",
@@ -93,10 +93,10 @@
    "ok": true,
    "fejl": "",
    "hash": "ed9a84ed70a15e78",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:17:47.494Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:47.494Z"
+   "tjekket": "2026-12-14T18:06:23.480Z"
   },
   {
    "id": "naestved_16q6abd",
@@ -115,7 +115,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:47.494Z"
+   "tjekket": "2026-12-14T18:06:23.480Z"
   },
   {
    "id": "naestved_1awnhit",
@@ -131,10 +131,10 @@
    "ok": true,
    "fejl": "",
    "hash": "650dae20f652f1f5",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:17:47.494Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:47.494Z"
+   "tjekket": "2026-12-14T18:06:23.480Z"
   },
   {
    "id": "naestved_1x2ww73",
@@ -153,7 +153,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:47.494Z"
+   "tjekket": "2026-12-14T18:06:23.480Z"
   },
   {
    "id": "naestved_2ui1nj",
@@ -168,11 +168,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "fbb704d32c13ef24",
-   "aendret": false,
-   "sidstAendret": "",
+   "hash": "dc89ed54a4c7bab7",
+   "aendret": true,
+   "sidstAendret": "2026-12-14T18:06:26.321Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:49.150Z"
+   "tjekket": "2026-12-14T18:06:26.321Z"
   },
   {
    "id": "naestved_1heygoy",
@@ -191,7 +191,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:49.150Z"
+   "tjekket": "2026-12-14T18:06:26.321Z"
   },
   {
    "id": "naestved_15kik3u",
@@ -207,10 +207,10 @@
    "ok": true,
    "fejl": "",
    "hash": "7cf37c5e6a3a0f8c",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:17:49.150Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:49.150Z"
+   "tjekket": "2026-12-14T18:06:26.321Z"
   },
   {
    "id": "faxe_qk8ifa",
@@ -225,11 +225,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "f97e42768604fd99",
+   "hash": "d98c3f9750141d3f",
    "aendret": true,
-   "sidstAendret": "2026-12-14T04:17:49.150Z",
+   "sidstAendret": "2026-12-14T18:06:26.321Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:49.150Z"
+   "tjekket": "2026-12-14T18:06:26.321Z"
   },
   {
    "id": "faxe_1mpskni",
@@ -248,7 +248,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:50.797Z"
+   "tjekket": "2026-12-14T18:06:27.706Z"
   },
   {
    "id": "faxe_137giiz",
@@ -263,11 +263,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "6ee30dc5e3412746",
-   "aendret": false,
-   "sidstAendret": "",
+   "hash": "85ef809699e1ef77",
+   "aendret": true,
+   "sidstAendret": "2026-12-14T18:06:27.706Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:50.797Z"
+   "tjekket": "2026-12-14T18:06:27.706Z"
   },
   {
    "id": "faxe_1lha8wv",
@@ -286,7 +286,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:50.797Z"
+   "tjekket": "2026-12-14T18:06:27.706Z"
   },
   {
    "id": "faxe_184eudb",
@@ -305,7 +305,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:50.797Z"
+   "tjekket": "2026-12-14T18:06:27.706Z"
   },
   {
    "id": "faxe_wi6dzi",
@@ -324,7 +324,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:53.475Z"
+   "tjekket": "2026-12-14T18:06:29.362Z"
   },
   {
    "id": "naestved_vxzsl2",
@@ -343,7 +343,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:53.475Z"
+   "tjekket": "2026-12-14T18:06:29.362Z"
   },
   {
    "id": "naestved_12v1m8m",
@@ -362,7 +362,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 6,
-   "tjekket": "2026-12-14T04:17:53.476Z"
+   "tjekket": "2026-12-14T18:06:29.362Z"
   },
   {
    "id": "naestved_6h78qu",
@@ -377,11 +377,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "c7eb693921d18fb6",
+   "hash": "e574288f7f93e78b",
    "aendret": true,
-   "sidstAendret": "2026-12-14T04:17:53.478Z",
+   "sidstAendret": "2026-12-14T18:06:29.365Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:53.478Z"
+   "tjekket": "2026-12-14T18:06:29.365Z"
   },
   {
    "id": "naestved_1xokf3c",
@@ -397,10 +397,10 @@
    "ok": true,
    "fejl": "",
    "hash": "bf2aa0eb14443567",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:17:54.852Z",
    "antal": 4,
-   "tjekket": "2026-12-14T04:17:54.852Z"
+   "tjekket": "2026-12-14T18:06:30.465Z"
   },
   {
    "id": "faxe_18docoy",
@@ -419,7 +419,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:54.853Z"
+   "tjekket": "2026-12-14T18:06:30.465Z"
   },
   {
    "id": "naestved_806eku",
@@ -433,11 +433,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "a5f419ea18aa166a",
-   "aendret": false,
-   "sidstAendret": "2026-12-13T04:20:57.315Z",
+   "hash": "85ebc193278a0efb",
+   "aendret": true,
+   "sidstAendret": "2026-12-14T18:06:30.466Z",
    "antal": 13,
-   "tjekket": "2026-12-14T04:17:54.853Z"
+   "tjekket": "2026-12-14T18:06:30.466Z"
   },
   {
    "id": "naestved_bil89z",
@@ -455,7 +455,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-08T03:37:08.873Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:54.855Z"
+   "tjekket": "2026-12-14T18:06:30.468Z"
   },
   {
    "id": "naestved_1myv3w9",
@@ -470,10 +470,10 @@
    "ok": true,
    "fejl": "",
    "hash": "bf2c97d7a6426ef6",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:17:57.258Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:57.258Z"
+   "tjekket": "2026-12-14T18:06:32.623Z"
   },
   {
    "id": "naestved_oa8pzz",
@@ -491,7 +491,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:57.258Z"
+   "tjekket": "2026-12-14T18:06:32.623Z"
   },
   {
    "id": "naestved_1uicdw1",
@@ -506,10 +506,10 @@
    "ok": true,
    "fejl": "",
    "hash": "bace263b5974d4b3",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:17:57.258Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:57.258Z"
+   "tjekket": "2026-12-14T18:06:32.623Z"
   },
   {
    "id": "naestved_1cz9p7l",
@@ -527,7 +527,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-11T04:10:08.965Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:17:57.258Z"
+   "tjekket": "2026-12-14T18:06:32.623Z"
   },
   {
    "id": "naestved_17ewm19",
@@ -542,10 +542,10 @@
    "ok": true,
    "fejl": "",
    "hash": "5dfcd773891b1d7c",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:18:08.791Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:08.792Z"
+   "tjekket": "2026-12-14T18:06:40.899Z"
   },
   {
    "id": "naestved_1wm588w",
@@ -563,7 +563,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-09T03:58:27.699Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:08.792Z"
+   "tjekket": "2026-12-14T18:06:40.899Z"
   },
   {
    "id": "naestved_1bo6ins",
@@ -581,7 +581,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:08.792Z"
+   "tjekket": "2026-12-14T18:06:40.899Z"
   },
   {
    "id": "naestved_1emls8i",
@@ -599,7 +599,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:08.792Z"
+   "tjekket": "2026-12-14T18:06:40.899Z"
   },
   {
    "id": "faxe_1yu12ib",
@@ -613,11 +613,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "0b0e4f8859411c9b",
-   "aendret": false,
-   "sidstAendret": "2026-12-13T04:21:06.303Z",
-   "antal": 9,
-   "tjekket": "2026-12-14T04:18:19.285Z"
+   "hash": "f9e3938b299b9031",
+   "aendret": true,
+   "sidstAendret": "2026-12-14T18:06:45.221Z",
+   "antal": 8,
+   "tjekket": "2026-12-14T18:06:45.221Z"
   },
   {
    "id": "faxe_8refl1",
@@ -635,7 +635,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-02T04:43:08.101Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:19.288Z"
+   "tjekket": "2026-12-14T18:06:45.224Z"
   },
   {
    "id": "faxe_1veuu7s",
@@ -653,7 +653,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:19.288Z"
+   "tjekket": "2026-12-14T18:06:45.224Z"
   },
   {
    "id": "faxe_equgnm",
@@ -671,7 +671,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:19.288Z"
+   "tjekket": "2026-12-14T18:06:45.224Z"
   },
   {
    "id": "faxe_h5n9po",
@@ -689,7 +689,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-07T03:39:24.890Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:21.187Z"
+   "tjekket": "2026-12-14T18:06:46.452Z"
   },
   {
    "id": "vordingborg_d91am4",
@@ -707,7 +707,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-08T03:37:20.906Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:21.187Z"
+   "tjekket": "2026-12-14T18:06:46.452Z"
   },
   {
    "id": "vordingborg_7qi1h8",
@@ -721,11 +721,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "b025b51e0d50056d",
-   "aendret": false,
-   "sidstAendret": "2026-12-13T04:21:07.641Z",
-   "antal": 8,
-   "tjekket": "2026-12-14T04:18:21.187Z"
+   "hash": "a96623717172db4d",
+   "aendret": true,
+   "sidstAendret": "2026-12-14T18:06:46.452Z",
+   "antal": 6,
+   "tjekket": "2026-12-14T18:06:46.452Z"
   },
   {
    "id": "vordingborg_7m2ptm",
@@ -743,7 +743,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-09T03:58:32.857Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:21.189Z"
+   "tjekket": "2026-12-14T18:06:46.454Z"
   },
   {
    "id": "vordingborg_14t7x06",
@@ -761,7 +761,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:28.462Z"
+   "tjekket": "2026-12-14T18:06:50.225Z"
   },
   {
    "id": "vordingborg_1et7dsg",
@@ -779,7 +779,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-11T04:10:24.692Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:28.462Z"
+   "tjekket": "2026-12-14T18:06:50.225Z"
   },
   {
    "id": "slagelse_x7p192",
@@ -793,11 +793,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "d0bf1bd2f5e45f72",
-   "aendret": false,
-   "sidstAendret": "2026-12-13T04:21:12.935Z",
+   "hash": "012e31a519660fd0",
+   "aendret": true,
+   "sidstAendret": "2026-12-14T18:06:50.226Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:28.462Z"
+   "tjekket": "2026-12-14T18:06:50.226Z"
   },
   {
    "id": "slagelse_10o9j",
@@ -815,7 +815,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-13T04:21:12.935Z",
    "antal": 3,
-   "tjekket": "2026-12-14T04:18:28.462Z"
+   "tjekket": "2026-12-14T18:06:50.226Z"
   },
   {
    "id": "slagelse_scfcpq",
@@ -830,10 +830,10 @@
    "ok": true,
    "fejl": "",
    "hash": "d1686142b2620eeb",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:18:40.487Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:40.488Z"
+   "tjekket": "2026-12-14T18:06:55.677Z"
   },
   {
    "id": "slagelse_1airovc",
@@ -851,7 +851,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:40.488Z"
+   "tjekket": "2026-12-14T18:06:55.677Z"
   },
   {
    "id": "slagelse_dh66xn",
@@ -869,7 +869,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-10T04:15:28.587Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:40.488Z"
+   "tjekket": "2026-12-14T18:06:55.677Z"
   },
   {
    "id": "soroe_v5r7qa",
@@ -887,7 +887,7 @@
    "aendret": false,
    "sidstAendret": "2026-12-07T03:39:34.297Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:40.488Z"
+   "tjekket": "2026-12-14T18:06:55.677Z"
   },
   {
    "id": "soroe_juwbdg",
@@ -902,10 +902,10 @@
    "ok": true,
    "fejl": "",
    "hash": "b8ace67dc98ba66e",
-   "aendret": true,
+   "aendret": false,
    "sidstAendret": "2026-12-14T04:18:51.038Z",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:51.038Z"
+   "tjekket": "2026-12-14T18:07:05.537Z"
   },
   {
    "id": "soroe_1kmk3rj",
@@ -919,11 +919,11 @@
    "status": 200,
    "ok": true,
    "fejl": "",
-   "hash": "fb97c32b3bff7f54",
-   "aendret": false,
-   "sidstAendret": "2026-12-11T04:10:40.187Z",
+   "hash": "3eccab6a21587c7b",
+   "aendret": true,
+   "sidstAendret": "2026-12-14T18:07:05.537Z",
    "antal": 4,
-   "tjekket": "2026-12-14T04:18:51.038Z"
+   "tjekket": "2026-12-14T18:07:05.537Z"
   },
   {
    "id": "soroe_dw8wow",
@@ -941,7 +941,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:51.039Z"
+   "tjekket": "2026-12-14T18:07:05.538Z"
   },
   {
    "id": "soroe_1ip3rlx",
@@ -959,7 +959,7 @@
    "aendret": false,
    "sidstAendret": "",
    "antal": 0,
-   "tjekket": "2026-12-14T04:18:51.039Z"
+   "tjekket": "2026-12-14T18:07:05.538Z"
   }
  ],
  "kultunaut": [
@@ -967,9 +967,9 @@
    "kommune": "naestved",
    "ok": true,
    "sider": 8,
-   "antal": 111,
+   "antal": 112,
    "fejl": "",
-   "tjekket": "2026-12-14T04:18:57.909Z"
+   "tjekket": "2026-12-14T18:07:10.702Z"
   },
   {
    "kommune": "faxe",
@@ -977,7 +977,7 @@
    "sider": 4,
    "antal": 30,
    "fejl": "",
-   "tjekket": "2026-12-14T04:19:01.086Z"
+   "tjekket": "2026-12-14T18:07:13.308Z"
   },
   {
    "kommune": "vordingborg",
@@ -985,7 +985,7 @@
    "sider": 2,
    "antal": 11,
    "fejl": "",
-   "tjekket": "2026-12-14T04:19:02.710Z"
+   "tjekket": "2026-12-14T18:07:14.639Z"
   },
   {
    "kommune": "slagelse",
@@ -993,7 +993,7 @@
    "sider": 25,
    "antal": 288,
    "fejl": "",
-   "tjekket": "2026-12-14T04:19:24.033Z"
+   "tjekket": "2026-12-14T18:07:30.635Z"
   },
   {
    "kommune": "soroe",
@@ -1001,7 +1001,7 @@
    "sider": 9,
    "antal": 55,
    "fejl": "",
-   "tjekket": "2026-12-14T04:19:31.470Z"
+   "tjekket": "2026-12-14T18:07:36.177Z"
   }
  ],
  "arrangementer": [
@@ -1309,19 +1309,6 @@
    "dato": "2026-12-14",
    "start": "",
    "slut": "",
-   "titel": "Juleugler",
-   "sted": "Haslev Bibliotek",
-   "kilde": "https://www.faxebibliotek.dk/haslev-bibliotek/arrangementer/born/juleugler-0",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Haslev Bibliotek",
-   "urlId": "faxe_1yu12ib"
-  },
-  {
-   "kommune": "faxe",
-   "dato": "2026-12-14",
-   "start": "",
-   "slut": "",
    "titel": "Vinterbøger - en læseudfordring for familier med børn (0-6 år)",
    "sted": "Haslev og Faxe Bibliotek",
    "kilde": "https://www.faxebibliotek.dk/haslev-bibliotek/arrangementer/born/vinterboger-en-laeseudfordring-familier-med-born-0-6-ar-0",
@@ -1420,32 +1407,6 @@
    "krydstjekket": false,
    "fra": "Haslev Bibliotek",
    "urlId": "faxe_1yu12ib"
-  },
-  {
-   "kommune": "vordingborg",
-   "dato": "2026-12-14",
-   "start": "10:00",
-   "slut": "11:00",
-   "titel": "Højtlæsning for voksne",
-   "sted": "Lundby Bibliotek",
-   "kilde": "https://www.vordingborgbibliotekerne.dk/lundby-bibliotek/arrangementer/litteratur/hojtlaesning-voksne/2026-12-14",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Vordingborg Bibliotek",
-   "urlId": "vordingborg_7qi1h8"
-  },
-  {
-   "kommune": "vordingborg",
-   "dato": "2026-12-14",
-   "start": "13:00",
-   "slut": "16:00",
-   "titel": "Upcyclingscafé",
-   "sted": "Vordingborg Bibliotek",
-   "kilde": "https://www.vordingborgbibliotekerne.dk/vordingborg-bibliotek/arrangementer/faellesskab/upcyclingscafe/2026-12-14",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "Vordingborg Bibliotek",
-   "urlId": "vordingborg_7qi1h8"
   },
   {
    "kommune": "vordingborg",
@@ -1654,6 +1615,18 @@
   },
   {
    "kommune": "naestved",
+   "dato": "2026-12-14",
+   "start": "20:00",
+   "slut": "",
+   "titel": "Danmark - Ungarn",
+   "sted": "Glumsø Biograf & Kulturhus",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=1&Area=N%C3%A6stved-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "naestved",
    "dato": "2026-12-15",
    "start": "14:00",
    "slut": "16:00",
@@ -1667,11 +1640,23 @@
   {
    "kommune": "naestved",
    "dato": "2026-12-15",
+   "start": "17:30",
+   "slut": "",
+   "titel": "Danmark - Montenegro",
+   "sted": "Glumsø Biograf & Kulturhus",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
+   "udsolgt": false,
+   "krydstjekket": false,
+   "fra": "KultuNaut"
+  },
+  {
+   "kommune": "naestved",
+   "dato": "2026-12-15",
    "start": "19:00",
    "slut": "21:00",
    "titel": "Julesorg - en samtaleaften om det der tynger, når lysene tændes",
    "sted": "Gl. Ridehus og Musikstalden",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=25&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=37&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -1683,7 +1668,7 @@
    "slut": "10:00",
    "titel": "Sangkuffert for de mindste",
    "sted": "Næstved Bibliotek og Borgerservice",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=61&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -1695,7 +1680,7 @@
    "slut": "",
    "titel": "Morgensang",
    "sted": "Holsted Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=49&Area=N%C3%A6stved-storkommune&",
+   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=61&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
@@ -1732,18 +1717,6 @@
    "titel": "Den sidste cykeltur",
    "sted": "Glumsø Biograf & Kulturhus",
    "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=73&Area=N%C3%A6stved-storkommune&",
-   "udsolgt": false,
-   "krydstjekket": false,
-   "fra": "KultuNaut"
-  },
-  {
-   "kommune": "naestved",
-   "dato": "2026-12-17",
-   "start": "09:45",
-   "slut": "",
-   "titel": "Morgensang",
-   "sted": "Sct. Mortens Kirke",
-   "kilde": "https://www.kultunaut.dk/perl/arrlist2/type-nynaut?startnr=85&Area=N%C3%A6stved-storkommune&",
    "udsolgt": false,
    "krydstjekket": false,
    "fra": "KultuNaut"
