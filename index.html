@@ -521,6 +521,13 @@ function saml(dates,fd,fundSrc){
   const appDoc=S.fund[appId()];if(appDoc&&Array.isArray(appDoc.arrangementer))appDoc.arrangementer.flatMap(delTider).forEach(e=>push(norm(e,'app')));
   (lok.raa||[]).forEach(e=>push(norm(e,'raa')));
   (lok.kn||[]).forEach(e=>push(norm(e,'kn')));
+  /* det, der er indsat under andre aviser (JSON, Søg uden Claude, rå tekst, KultuNaut), følger med, når datoen er den samme */
+  const brugt=new Set([appId(),fundSrc==='fund'?fundId():ugeId()]);
+  for(const[id,doc]of Object.entries(S.fund||{})){if(brugt.has(id)||!id.startsWith(komId+'_')||!doc||!Array.isArray(doc.arrangementer))continue;
+    const src=id.includes('_app_')?'app':id.includes('_uge_')?'uge':'fund';
+    doc.arrangementer.filter(e=>dates.includes(e.dato)).flatMap(delTider).forEach(e=>push(norm(e,src)))}
+  try{const praefiks='ts:'+komId+':',egen=lokKey();for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k||!k.startsWith(praefiks)||k===egen||!/\d{4}-\d{2}-\d{2}$/.test(k))continue;
+    const o=JSON.parse(localStorage.getItem(k)||'{}');(o.raa||[]).filter(e=>dates.includes(e.dato)).forEach(e=>push(norm(e,'raa')));(o.kn||[]).filter(e=>dates.includes(e.dato)).forEach(e=>push(norm(e,'kn')))}}catch(e){}
   for(const e of out){const v=new Set(e.kilder.map(vaert));e.vaerter=[...v];e.krydskilder=v.size>=2?[...v]:null;if(e.krydskilder)e.ok=true;e.links=[...new Set(e.kilder.flatMap(x=>[kildeLink(x),/^https?:/i.test(x.kilde2||'')?x.kilde2:'']).filter(Boolean))];if(!e.mangler){const m=e.kilder.find(x=>x.mangler);if(m)e.mangler=m.mangler}delete e.kilder;
     e.tid=komId+'_'+hash(noegle(e));const t=S.tjek[e.tid];e.t=t||null;e.fjernet=false;
     e.autoOk=!!e.ok;
